@@ -1,7 +1,7 @@
 import { HashRouter, Routes, Route } from "react-router-dom";
 import ScrollToTop from "./components/common/ScrollToTop";
 import Navbar from "./components/layout/Navbar";
-import Footer from "./components/layout/footer";
+import Footer from "./components/layout/Footer";
 import FloatingContact from "./components/layout/FloatingContact";
 
 // Pages
