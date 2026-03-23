@@ -1,0 +1,391 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "business": "Business Areas",
+    "business_areas": "Business Areas",
+    "production": "Production",
+    "team": "Team",
+    "contact": "Contact",
+    "light_mode": "Light Mode",
+    "dark_mode": "Dark Mode",
+    "switch_to_amh": "Switch to Amharic",
+    "switch_to_en": "Switch to English"
+  },
+  "hero": {
+    "badge": "Premium Baltina Products",
+    "title_1": "Empowering ",
+    "title_2": "Agriculture",
+    "title_3": ", Delivering Quality Food Products",
+    "subtitle": "Experience the finest Ethiopian agricultural and processed food products. From our farms directly to your table, maintaining international quality standards.",
+    "explore": "Explore Products",
+    "contact_us": "Contact Us"
+  },
+  "home": {
+    "about_preview": {
+      "title": "About Matinsun",
+      "desc": "Registered under Baltina PLC, Matinsun is dedicated to scaling Ethiopian agriculture through uncompromising quality, innovation, and global export reach. We are committed to empowering local farming communities while delivering the finest processed food products to the world.",
+      "cta": "Read More"
+    },
+    "products_highlight": {
+      "title": "Our Premium Products",
+      "subtitle": "Discover our range of processed Baltina products, crafted for authentic taste and exceptional quality.",
+      "cta": "View All Products",
+      "categories": {
+        "spices": "Spices & Seasonings",
+        "grains": "Cereals & Grains",
+        "processed": "Processed Foods"
+      }
+    },
+    "business_expansion": {
+      "title": "Global Business Expansion",
+      "subtitle": "Bridging local agricultural excellence with global markets through comprehensive business solutions.",
+      "export_title": "Export",
+      "export_desc": "Supplying premium Ethiopian agricultural products to international markets with strict adherence to global quality and safety standards.",
+      "import_title": "Import",
+      "import_desc": "Sourcing high-quality agricultural inputs and processing machinery to enhance local production capabilities.",
+      "logistics_title": "Logistics",
+      "logistics_desc": "Ensuring smooth and efficient supply chain management from farm gates to consumer packaging facilities."
+    },
+    "production_process": {
+      "title": "Our Production Process",
+      "subtitle": "From seed to shelf, our process ensures uncompromising quality at every step.",
+      "step1_title": "Sourcing",
+      "step1_desc": "Partnering with local farmers for the best raw materials.",
+      "step2_title": "Quality Check",
+      "step2_desc": "Rigorous lab testing for standards compliance.",
+      "step3_title": "Processing",
+      "step3_desc": "State-of-the-art hygienic food processing.",
+      "step4_title": "Packaging",
+      "step4_desc": "Secure packaging for extended shelf life."
+    },
+    "cta": {
+      "title": "Ready to Partner With Us?",
+      "subtitle": "Join us in bringing premium Ethiopian agricultural products to the world.",
+      "contact": "Contact Us",
+      "call": "Call Now"
+    }
+  },
+  "footer": {
+    "intro": "Empowering Agriculture, Delivering Quality Food Products. Registered under Baltina PLC.",
+    "links_title": "Quick Links",
+    "business_title": "Business Areas",
+    "contact_title": "Contact Us",
+    "areas": {
+      "export": "Agricultural Export",
+      "import": "Input Import",
+      "logistics": "Logistics & Distribution",
+      "manufacturing": "Local Manufacturing"
+    },
+    "address": "Sheger City – Gelan Sub City, Ethiopia",
+    "copyright": "All rights reserved."
+  },
+
+  "about": {
+    "badge": "Who We Are",
+    "title_1": "About ",
+    "title_2": "Matinsun.",
+    "subtitle": "Registered under Baltina PLC. Scaling Ethiopian agriculture through uncompromising quality, innovation, and global export reach.",
+    "overview": {
+      "tag": "Company Overview",
+      "title": "Matinsun Agricultural Product Sales & Manufacturing",
+      "p1_bold": "Registered under Baltina PLC",
+      "p1_rest": ", Matinsun stands at the forefront of agricultural excellence. We are driven by a visionary approach to scale Ethiopian agriculture through uncompromising quality, technological innovation, and an ever-expanding global export reach.",
+      "hub_title": "Headquarters & Processing Hub",
+      "hub_desc_1": "Strategically located in ",
+      "hub_desc_bold": "Sheger City – Gelan Sub City",
+      "hub_desc_2": ", our state-of-the-art facilities empower us to source the finest raw materials, process them with rigorous safety standards, and deliver premium food products to global markets."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "desc": "To produce and distribute the finest quality agricultural and processed food products, elevating the standard of Ethiopian Baltina goods globally while directly empowering local farming communities."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "desc": "To be the leading, most trusted agribusiness brand in East Africa, setting the absolute benchmark for food safety, technological innovation in production, and sustainable agricultural logistics."
+    },
+    "impact": {
+      "global": "Global",
+      "export": "Export Reach",
+      "quality": "100%",
+      "assured": "Quality Assured"
+    },
+    "cta": {
+      "title": "Partner with Excellence.",
+      "desc": "Experience the Matinsun standard of agricultural export and manufacturing."
+    },
+    "values": {
+      "title": "Core Values",
+      "desc": "The foundational pillars that guide our operations, our quality, and our commitment to Ethiopia and the world.",
+      "list": {
+        "quality": { "title": "Absolute Quality", "desc": "No compromises. International certification standards at every level." },
+        "growth": { "title": "Sustainable Growth", "desc": "Environmentally conscious farming and ethical sourcing." },
+        "community": { "title": "Community First", "desc": "Empowering local farmers and maintaining fair trade principles." },
+        "innovation": { "title": "Innovation", "desc": "Applying modern technology to traditional food processing methods." },
+        "transparency": { "title": "Transparency", "desc": "Clear, trackable production from farm to consumer packaging." },
+        "trust": { "title": "Customer Trust", "desc": "Building long-term relationships through consistent excellence." }
+      }
+    }
+  },
+
+
+  "products": {
+    "badge": "Premium Quality",
+    "title_1": "Our Premium ",
+    "title_2": "Products",
+    "subtitle": "Authentic Ethiopian agricultural goods, processed and packaged to international standards for purity and quality.",
+    "search_placeholder": "Search products...",
+    "no_results": "No Products Found",
+    "no_results_desc": "Try adjusting your search or category filter.",
+    "quick_view": "Quick View",
+    "select_size": "Select Packaging Size",
+    "clear_filters": "Clear Filters",
+    "categories": {
+      "all": "All",
+      "spices": "Spices",
+      "flours": "Flours & Blends",
+      "traditional": "Traditional"
+    },
+    "items": {
+      "berbere": { "name": "Matisun Berbere", "desc": "Premium Ethiopian spicy blend made from sun-dried red chilies and authentic spices. Perfect for rich wots." },
+      "shiro": { "name": "Matisun Meten Shiro", "desc": "Expertly spiced chickpea flour blend used to make Ethiopia's most beloved stew." },
+      "bula": { "name": "Matisun Bula", "desc": "Highly nutritious powder extracted from the Enset plant, perfect for rich, smooth porridge." },
+      "beso": { "name": "Matisun Beso", "desc": "Roasted barley flour, an excellent source of energy, traditionally consumed as a drink or healthy snack." },
+      "mitmita": { "name": "Matisun Mitmita", "desc": "Extra hot spice blend made from bird's eye chili, cardamom, cloves, and salt. Best for raw meat or flavoring." },
+      "atmit": { "name": "Matisun Oat Atimit", "desc": "A soothing and highly nutritious oat-based porridge blend, rich in fiber and vital vitamins." },
+      "abish": { "name": "Matisun Abish Flour", "desc": "Pure fenugreek flour renowned for its incredible health benefits, distinct flavor, and medicinal properties." }
+    },
+    "quality": {
+      "title": "The Matinsun Standard",
+      "desc": "Every product that leaves our facility goes through rigorous testing to ensure it meets global export standards.",
+      "p1": { "title": "100% Authentic", "desc": "Sourced directly from local Ethiopian farmers ensuring pure, unadulterated quality." },
+      "p2": { "title": "Hygienic Processing", "desc": "Processed in our state-of-the-art facilities with strict adherence to food safety protocols." },
+      "p3": { "title": "Export Ready", "desc": "Packaged to preserve freshness and aroma, fully compliant with international shipping standards." }
+    },
+    "cta": {
+      "title": "Looking for Bulk Export?",
+      "desc": "We supply premium Ethiopian agricultural products to businesses worldwide. Contact our team for wholesale pricing and logistics.",
+      "button": "Request a Quote"
+    }
+  },
+  
+  "business": {
+    "badge": "Our Expertise",
+    "title_1": "Business ",
+    "title_2": "Areas",
+    "subtitle": "Discover our comprehensive range of agricultural and business solutions.",
+    "areas": {
+      "export": {
+        "title": "Agricultural Export",
+        "desc": "Supplying premium Ethiopian agricultural products to international markets. Strict adherence to global quality, safety, and hygiene standards.",
+        "items": {
+          "coffee": "Raw Coffee Beans", 
+          "oilseeds": "Oilseeds (Sesame, Niger seed)", 
+          "pulses": "Pulses & Lentils", 
+          "processed": "Processed Baltina Products"
+        },
+        "points": ["Global Market Reach", "Premium Quality Crops", "Strict Safety Standards", "Sustainable Farming Partners"]
+      },
+      "import": {
+        "title": "Input Import",
+        "desc": "Sourcing high-quality agricultural inputs and processing machinery to enhance local production capabilities.",
+        "items": {
+          "machinery": "Modern Farming Machinery",
+          "herbicides": "Eco-friendly Herbicides",
+          "pesticides": "Pesticides & Treatments",
+          "seeds": "High-yield Seeds",
+          "fertilizers": "Advanced Fertilizers",
+          "irrigation": "Drip Irrigation Systems"
+        },
+        "points": ["Modern Machinery", "High-Yield Seeds", "Organic Fertilizers", "Production Technology"]
+      },
+      "manufacturing": {
+        "title": "Local Manufacturing",
+        "desc": "State-of-the-art facilities processing raw materials into premium finished goods.",
+        "items": {
+          "hygienic": "Hygienic Processing",
+          "packaging": "Advanced Packaging",
+          "qa": "Quality Assurance",
+          "value": "Value Addition"
+        },
+        "points": ["Hygienic Processing", "Advanced Packaging", "Quality Assurance", "Value Addition"]
+      },
+      "logistics": {
+        "title": "Logistics & Distribution",
+        "desc": "Ensuring smooth and efficient supply chain management from farm gates to consumer packaging facilities.",
+        "content": "Our modernized fleet ensures that raw materials reach our manufacturing hubs efficiently, and our packaged products are delivered securely without losing their freshness. We heavily prioritize safety, speed, and trackability.",
+        "items": {
+          "cold": "Cold Chain Storage",
+          "fleet": "Fleet Management",
+          "delivery": "Timely Delivery",
+          "tracking": "Inventory Tracking"
+        },
+        "points": ["Cold Chain Storage", "Fleet Management", "Timely Delivery", "Inventory Tracking"]
+      }
+    },
+    "show_more": "Show More",
+    "show_less": "Show Less",
+    "consult_cta": {
+      "title": "Ready to Start a Project?",
+      "desc": "From global export to dedicated landscaping, our team is ready to deliver excellence.",
+      "button": "Consult With Us"
+    },
+    "landscaping": {
+      "title": "Landscaping Services",
+      "desc": "We provide professional landscaping services for residential, commercial, and agricultural projects.",
+      "points": [
+        "Landscape design and planning",
+        "Garden development and maintenance",
+        "Tree planting and nursery development",
+        "Irrigation system installation",
+        "Green area beautification and environmental improvement"
+      ]
+    },
+    "consulting": {
+      "title": "Agricultural and Processing Consulting",
+      "desc": "We offer expert consulting services in agriculture and agro-processing to farmers, businesses, and investors.",
+      "points": [
+        "Farm planning and management",
+        "Crop selection and modern farming techniques",
+        "Soil fertility and water management",
+        "Post-harvest handling and storage",
+        "Food processing and value addition techniques",
+        "Strategic business and investment advisory"
+      ]
+    }
+  },
+
+
+  "production": {
+    "badge": "Seed to Shelf",
+    "title_1": "Our ",
+    "title_2": "Production",
+    "title_3": " Process",
+    "subtitle": "State-of-the-art facilities merging traditional Ethiopian quality with modern global standards.",
+    "phase": "Phase",
+    "steps": {
+      "selection": { "title": "Selection", "desc": "Careful hand-selection of the finest raw materials directly from trusted local Ethiopian farms." },
+      "cleaning": { "title": "Cleaning", "desc": "Extensive multi-stage cleaning processes to ensure zero impurities before milling." },
+      "roasting": { "title": "Roasting", "desc": "Precision temperature-controlled roasting to lock in authentic traditional flavors and aromas." },
+      "grinding": { "title": "Grinding", "desc": "State-of-the-art closed milling systems ensuring perfect consistency and texture for every spice and flour blend." },
+      "quality": { "title": "Quality Control", "desc": "Strict laboratory testing to systematically verify purity, spice levels, and absolute food safety." },
+      "packaging": { "title": "Packaging", "desc": "Hygienic, moisture-proof vacuum packaging line designed to ensure maximum shelf life." },
+      "distribution": { "title": "Distribution", "desc": "Efficient logistics network dispatching optimally fresh products both locally and globally." }
+    },
+    "process": {
+      "title": "Our Production Process",
+      "subtitle": "Every product goes through our rigorous 7-step process to ensure unparalleled flavor, safety, and shelf-life."
+    },
+    "qc": {
+      "badge": "Zero Compromise",
+      "title": "State-of-the-Art Quality Control",
+      "desc": "Before any product leaves our facility, it undergoes rigorous laboratory testing. We test for moisture levels, purity, aroma potency, and strict adherence to international food safety regulations.",
+      "points": ["ISO Certified Processing", "Automated Sorting Technology", "Climate-Controlled Storage", "Daily Batch Testing"],
+      "export_grade": "100% Export Grade",
+      "standards": "Meeting Global EU & US Standards"
+    },
+    "sustain": {
+      "title": "Sustainable & Organic",
+      "desc": "We believe in giving back to the earth that gives to us. Our production processes are designed to minimize waste, maximize energy efficiency, and empower local farming communities.",
+      "water": { "title": "Water Conservation", "desc": "Advanced washing stations that recycle and purify water during the cleaning phases." },
+      "organic": { "title": "100% Organic Supply", "desc": "Sourced from farmers who strictly use natural composting and organic farming techniques." },
+      "packaging": { "title": "Eco-Packaging", "desc": "Transitioning to fully biodegradable export packaging to reduce our carbon footprint." }
+    },
+    "cta": {
+      "title": "Taste the Difference",
+      "desc": "Ready to experience our export-quality agricultural products?"
+    }
+  },
+
+
+  "team": {
+    "badge": "Our People",
+    "title_1": "Our ",
+    "title_2": "Leadership",
+    "title_3": " & Team",
+    "subtitle": "A dedicated group of agricultural experts, logistics masters, and visionaries driving Ethiopian excellence.",
+    "leadership_title": "Executive Leadership",
+    "divisions_title": "Department Divisions",
+    "divisions_subtitle": "The specialized experts ensuring quality at every phase.",
+    "roles": {
+      "founder": "Owner / Founder",
+      "board": "Board of Directors",
+      "general_manager": "General Manager",
+      "executive": "Executive Office",
+      "deputy_manager": "Deputy Manager",
+      "operations_hq": "Operations HQ",
+      "ops_supervisors": "Operations Supervisors",
+      "quality_control": "Quality Control Officers",
+      "sales_marketing": "Sales & Marketing",
+      "digital_marketing": "Digital Marketing",
+      "logistics": "Logistics Team",
+      "support": "Support Staff"
+    },
+    "culture": {
+      "title": "Driven by Passion. United by Excellence.",
+      "desc": "At Matinsun, we believe that the quality of our products is a direct reflection of the people behind them. Our culture is built on continuous learning, unwavering integrity, and a shared mission to represent Ethiopia on the world stage.",
+      "points": {
+        "global": "Global Mindset",
+        "global_desc": "Understanding international markets.",
+        "community": "Community First",
+        "community_desc": "Always empowering local farmers."
+      }
+    },
+    "cta": {
+      "title": "Work With the Best",
+      "desc": "Get in touch with our team of experts to discuss bulk orders, consulting, or partnerships."
+    }
+  },
+
+
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We want to hear from you. Reach out for bulk orders, export inquiries, or general support.",
+    "details_title": "Contact Details",
+    "hq_title": "Our Headquarters",
+    "hq_address": "Sheger City – Gelan Sub City, Ethiopia",
+    "phone_title": "Phone Number",
+    "email_title": "Email Address",
+    "whatsapp_cta": "Chat on WhatsApp",
+    "whatsapp_subtitle": "Instant replies from our sales team",
+    "form_title": "Send an Inquiry",
+    "full_name": "Full Name",
+    "full_name_placeholder": "John Doe",
+    "email": "Email",
+    "email_placeholder": "john@example.com",
+    "phone": "Phone",
+    "phone_placeholder": "+251...",
+    "subject": "Subject",
+    "subject_options": {
+      "bulk": "Bulk Order / Export Inquiry",
+      "local": "Local Distribution Status",
+      "support": "General Support",
+      "careers": "Careers"
+    },
+    "message": "Message",
+    "message_placeholder": "How can we help you?",
+    "send_button": "Send Message",
+    "sending": "Sending...",
+    "success_message": "Thank you! Your message has been sent successfully.",
+    "error_message": "Oops! Something went wrong. Please try again later.",
+    "validation": {
+      "required": "This field is required",
+      "invalid_email": "Invalid email address",
+      "invalid_phone": "Invalid phone number"
+    }
+  },
+
+  
+  "chat": {
+    "title": "Matinsun AI",
+    "online": "ONLINE",
+    "assistant": "AI Assistant",
+    "teaser_msg": "Ask Matinsun AI...",
+    "placeholder": "Ask me a question...",
+    "welcome_msg": "Hello! Welcome to Matinsun. How can I assist you with our agricultural products today?",
+    "error_msg": "I'm sorry, I'm having trouble connecting right now. Please try again later!"
+  }
+
+  
+}

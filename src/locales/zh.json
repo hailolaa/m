@@ -1,0 +1,377 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "products": "产品中心",
+    "business": "业务领域",
+    "business_areas": "业务领域",
+    "production": "生产过程",
+    "team": "团队介绍",
+    "contact": "联系我们",
+    "light_mode": "日间模式",
+    "dark_mode": "夜间模式",
+    "switch_to_amh": "切换至阿姆哈拉语",
+    "switch_to_en": "切换至英语"
+  },
+  "hero": {
+    "badge": "优质 Baltina 产品",
+    "title_1": "赋能",
+    "title_2": "农业",
+    "title_3": "，交付卓越品质",
+    "subtitle": "体验源自埃塞俄比亚的顶级农产品及加工食品。从农场直达餐桌，恪守国际质量标准。",
+    "explore": "探索产品",
+    "contact_us": "联系我们"
+  },
+  "home": {
+    "about_preview": {
+      "title": "关于 Matinsun",
+      "desc": "Matinsun 隶属于 Baltina PLC，致力于通过品质、创新和全球出口贸易来扩展埃塞俄比亚农业。",
+      "cta": "了解更多"
+    },
+    "products_highlight": {
+      "title": "优质产品",
+      "subtitle": "探索我们的 Baltina 系列产品，匠心打造，回味悠长。",
+      "cta": "查看所有产品",
+      "categories": {
+        "spices": "香料与调味品",
+        "grains": "谷物与粮食",
+        "processed": "加工食品"
+      }
+    },
+    "business_expansion": {
+      "title": "全球业务扩展",
+      "subtitle": "通过全方位的业务解决方案，将本地卓越农业与全球市场接轨。",
+      "export_title": "出口业务",
+      "export_desc": "严格遵守全球质量和安全标准，为国际市场提供优质埃塞俄比亚农产品。",
+      "import_title": "进口业务",
+      "import_desc": "采购高质量农业投入品和加工机械，提升本地生产能力。",
+      "logistics_title": "物流服务",
+      "logistics_desc": "确保从产地到包装环节的高效供应链管理。"
+    },
+    "production_process": {
+      "title": "我们的生产工艺",
+      "subtitle": "从种子到货架，我们的流程确保了对品质的极致追求。",
+      "step1_title": "资源采购",
+      "step1_desc": "与当地农户合作，获取最优质的原材料。",
+      "step2_title": "质量检测",
+      "step2_desc": "严格的实验室合规性测试。",
+      "step3_title": "精细加工",
+      "step3_desc": "采用先进的卫生食品加工技术。",
+      "step4_title": "专业包装",
+      "step4_desc": "安全包装，延长保质期。"
+    },
+    "cta": {
+      "title": "准备好与我们合作了吗？",
+      "subtitle": "加入我们，将埃塞俄比亚优质农产品推向世界。",
+      "contact": "联系我们",
+      "call": "立即致电"
+    }
+  },
+  "footer": {
+    "intro": "赋能农业，交付卓越食品。隶属于 Baltina PLC。",
+    "links_title": "快速链接",
+    "business_title": "业务领域",
+    "contact_title": "联系我们",
+    "areas": {
+      "export": "农产品出口",
+      "import": "投入品进口",
+      "logistics": "物流与配送",
+      "manufacturing": "本地制造"
+    },
+    "address": "埃塞俄比亚，谢格尔市 - 杰兰区",
+    "copyright": "版权所有。"
+  },
+  "about": {
+    "badge": "关于我们",
+    "title_1": "走进 ",
+    "title_2": "Matinsun.",
+    "subtitle": "隶属于 Baltina PLC。通过卓越品质和创新扩展埃塞俄比亚农业。",
+    "overview": {
+      "tag": "公司概况",
+      "title": "Matinsun 农产品销售与制造",
+      "p1_bold": "隶属于 Baltina PLC",
+      "p1_rest": "，Matinsun 走在农业卓越发展的最前沿。",
+      "hub_title": "总部与加工中心",
+      "hub_desc_1": "战略重点位于 ",
+      "hub_desc_bold": "谢格尔市 - 杰兰区",
+      "hub_desc_2": "。"
+    },
+    "mission": {
+      "title": "我们的使命",
+      "desc": "生产和分销最优质的农产品及加工食品，提升全球标准。"
+    },
+    "vision": {
+      "title": "我们的愿景",
+      "desc": "成为东非最受信任的一流农业品牌。"
+    },
+    "impact": {
+      "global": "全球",
+      "export": "出口足迹",
+      "quality": "100%",
+      "assured": "品质保证"
+    },
+    "cta": {
+      "title": "追求卓越。",
+      "desc": "体验 Matinsun 服务标准。"
+    },
+    "values": {
+      "title": "核心价值",
+      "desc": "指引我们运营的基本支柱。",
+      "list": {
+        "quality": { "title": "绝对品质", "desc": "绝不妥协。" },
+        "growth": { "title": "可持续增长", "desc": "环保耕作。" },
+        "community": { "title": "社区优先", "desc": "赋能当地农户。" },
+        "innovation": { "title": "持续创新", "desc": "现代技术应用。" },
+        "transparency": { "title": "透明度", "desc": "清晰可追溯的生产。" },
+        "trust": { "title": "客户信任", "desc": "建立长期合作关系。" }
+      }
+    }
+  },
+  "products": {
+    "badge": "品质卓越",
+    "title_1": "精品 ",
+    "title_2": "推荐",
+    "subtitle": "地道埃塞俄比亚农产品，按国际标准加工包装。",
+    "search_placeholder": "搜索产品...",
+    "no_results": "未找到相关产品",
+    "no_results_desc": "请尝试调整搜索关键词。",
+    "quick_view": "快速预览",
+    "select_size": "选择规格",
+    "clear_filters": "清空筛选",
+    "categories": {
+      "all": "全部",
+      "spices": "香料",
+      "flours": "面粉与配方",
+      "traditional": "传统产品"
+    },
+    "items": {
+      "berbere": { "name": "Matisun 贝贝里辣粉", "desc": "顶级埃塞俄比亚纯正香料混合物。" },
+      "shiro": { "name": "Matisun 希罗粉", "desc": "精选鹰嘴豆面粉混合物。" },
+      "bula": { "name": "Matisun 布拉粉", "desc": "提取自假香蕉树的营养粉。" },
+      "beso": { "name": "Matisun 贝索粉", "desc": "烤大麦面粉，极佳的能量来源。" },
+      "mitmita": { "name": "Matisun 米特米塔辣椒粉", "desc": "特辣调味香料混合物。" },
+      "atmit": { "name": "Matisun 燕麦粉", "desc": "营养丰富的燕麦粥混合物。" },
+      "abish": { "name": "Matisun 葫芦巴粉", "desc": "纯度极高的健康调味品。" }
+    },
+    "quality": {
+      "title": "Matinsun 标准",
+      "desc": "每件产品都经过严格测试。",
+      "p1": { "title": "100% 正宗", "desc": "直接源自农户。" },
+      "p2": { "title": "卫生加工", "desc": "在现代设施中化加工。" },
+      "p3": { "title": "出口等级", "desc": "保持新鲜，合规出口。" }
+    },
+    "cta": {
+      "title": "大宗贸易合作？",
+      "desc": "全球供应，欢迎联系我们获取批发报价。",
+      "button": "请求报价"
+    }
+  },
+  "business": {
+    "badge": "专业技能",
+    "title_1": "业务 ",
+    "title_2": "领域",
+    "subtitle": "探索农业解决方案。",
+    "areas": {
+      "export": {
+        "title": "农产品出口",
+        "desc": "将埃塞俄比亚优质农产品推向全球。",
+        "items": {
+          "coffee": "原味咖啡豆", 
+          "oilseeds": "油籽（芝麻、油菜籽）", 
+          "pulses": "豆类与扁豆", 
+          "processed": "加工农产品"
+        },
+        "points": ["全球覆盖", "卓越品质", "安全合规", "可持续合作"]
+      },
+      "import": {
+        "title": "投入品进口",
+        "desc": "采购先进农业机械与投入品。",
+        "items": {
+          "machinery": "现代农机",
+          "herbicides": "环保除草剂",
+          "pesticides": "农药",
+          "seeds": "高产种子",
+          "fertilizers": "高级肥料",
+          "irrigation": "灌溉系统"
+        },
+        "points": ["现代机械", "高产种子", "有机肥料", "生产技术"]
+      },
+      "manufacturing": {
+        "title": "本地制造",
+        "desc": "先进设施助力原材料转化为成品。",
+        "items": {
+          "hygienic": "卫生加工",
+          "packaging": "先进包装",
+          "qa": "质量保证",
+          "value": "价值提升"
+        },
+        "points": ["卫生", "包装", "质量", "增值"]
+      },
+      "logistics": {
+        "title": "物流与配送",
+        "desc": "高效供应链管理。",
+        "content": "我们重视安全、速度和可追溯性。",
+        "items": {
+          "cold": "冷链储存",
+          "fleet": "车队管理",
+          "delivery": "及时交付",
+          "tracking": "库存跟踪"
+        },
+        "points": ["冷链", "车队", "准时", "跟踪"]
+      }
+    },
+    "show_more": "查看更多",
+    "show_less": "收起",
+    "consult_cta": {
+      "title": "准备好开始了吗？",
+      "desc": "我们的团队随时为您服务。",
+      "button": "咨询我们"
+    },
+    "landscaping": {
+      "title": "园林绿化服务",
+      "desc": "提供专业的绿化设计与维护。",
+      "points": [
+        "景观设计与规划",
+        "花园建设与维护",
+        "苗木种植与培育",
+        "灌溉系统安装",
+        "城市空间美化"
+      ]
+    },
+    "consulting": {
+      "title": "农业与加工咨询",
+      "desc": "提供专业技术支持。",
+      "points": [
+        "农场管理",
+        "作物选择",
+        "水土管理",
+        "产后处理",
+        "加工技术",
+        "投资建议"
+      ]
+    }
+  },
+  "production": {
+    "badge": "全程品质管控",
+    "title_1": "生产 ",
+    "title_2": "工艺",
+    "title_3": " ",
+    "subtitle": "融合传统工艺与现代化国际标准。",
+    "phase": "阶段",
+    "steps": {
+      "selection": { "title": "筛选", "desc": "手工精选优质原材料。" },
+      "cleaning": { "title": "清洁", "desc": "多级清洁除杂项目。" },
+      "roasting": { "title": "烘焙", "desc": "精准恒温烘焙。" },
+      "grinding": { "title": "研磨", "desc": "确保均匀细腻。" },
+      "quality": { "title": "质检", "desc": "严格实验室测试。" },
+      "packaging": { "title": "包装", "desc": "真空卫生包装。" },
+      "distribution": { "title": "配送", "desc": "高效配送网络。" }
+    },
+    "process": {
+      "title": "生产工艺流",
+      "subtitle": "7步流程确保品质与风味。"
+    },
+    "qc": {
+      "badge": "绝不妥协",
+      "title": "尖端质量控制",
+      "desc": "严格履行各项检验标准。",
+      "points": ["ISO 认证", "自动分拣", "控温存储", "每批次检测"],
+      "export_grade": "100% 出口等级",
+      "standards": "符合 EU 欧盟和 US 美国标准"
+    },
+    "sustain": {
+      "title": "可持续与有机",
+      "desc": "尊重自然，回馈大地。",
+      "water": { "title": "节约用水", "desc": "水资源回收系统。" },
+      "organic": { "title": "100% 有机供应", "desc": "采用有机耕作方式。" },
+      "packaging": { "title": "环保包装", "desc": "向生物降解包装转型。" }
+    },
+    "cta": {
+      "title": "品味非凡",
+      "desc": "准备好体验我们的出口级产品了吗？"
+    }
+  },
+  "team": {
+    "badge": "我们的人才",
+    "title_1": "领导层 ",
+    "title_2": "与 ",
+    "title_3": "团队",
+    "subtitle": "由农业专家组成的专业团队。",
+    "leadership_title": "高管团队",
+    "divisions_title": "职能部门",
+    "divisions_subtitle": "各领域的质量守卫者。",
+    "roles": {
+      "founder": "创始人",
+      "board": "董事会",
+      "general_manager": "总经理",
+      "executive": "行政办公室",
+      "deputy_manager": "副总经理",
+      "operations_hq": "运营总部",
+      "ops_supervisors": "运营主管",
+      "quality_control": "质检官",
+      "sales_marketing": "销售与市场",
+      "digital_marketing": "数字营销",
+      "logistics": "物流团队",
+      "support": "后勤职员"
+    },
+    "culture": {
+      "title": "源于热爱，追求卓越。",
+      "desc": "Matinsun 的品质代表了我们的员工。",
+      "points": {
+        "global": "全球视野",
+        "global_desc": "深耕国际市场。",
+        "community": "社区回馈",
+        "community_desc": "持续赋能当地农户。"
+      }
+    },
+    "cta": {
+      "title": "与最好的团队共事",
+      "desc": "欢迎咨询洽谈。"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "我们期待为您提供服务。",
+    "details_title": "联系详情",
+    "hq_title": "公司总部",
+    "hq_address": "埃塞俄比亚，谢格尔市",
+    "phone_title": "电话",
+    "email_title": "邮箱",
+    "whatsapp_cta": "在 WhatsApp 交流",
+    "whatsapp_subtitle": "即时获取回复",
+    "form_title": "在线咨询",
+    "full_name": "姓名",
+    "full_name_placeholder": "张三",
+    "email": "邮箱",
+    "email_placeholder": "zhangsan@example.com",
+    "phone": "电话",
+    "phone_placeholder": "+251...",
+    "subject": "主题",
+    "subject_options": {
+      "bulk": "大宗下单 / 出口咨询",
+      "local": "本地经销",
+      "support": "普通支持",
+      "careers": "招贤纳士"
+    },
+    "message": "留言",
+    "message_placeholder": "我们可以如何帮助您？",
+    "send_button": "发送消息",
+    "sending": "发送中...",
+    "success_message": "谢谢！您的消息已成功发送。",
+    "error_message": "出错了，请稍后再试。",
+    "validation": {
+      "required": "必填项",
+      "invalid_email": "邮箱格式不正确",
+      "invalid_phone": "电话号码不正确"
+    }
+  },
+  "chat": {
+    "title": "Matinsun AI",
+    "online": "在线",
+    "assistant": "AI 助手",
+    "teaser_msg": "咨询 Matinsun AI...",
+    "placeholder": "输入您的问题...",
+    "welcome_msg": "您好！欢迎咨询。有什么可以帮您的？",
+    "error_msg": "连接出现问题，请重试。"
+  }
+}

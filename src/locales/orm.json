@@ -1,0 +1,376 @@
+{
+  "nav": {
+    "home": "Mana",
+    "about": "Waa'ee Keenya",
+    "products": "Oomishoota",
+    "business": "Bakka Daldaa",
+    "business_areas": "Bakka Daldaa",
+    "production": "Oomisha",
+    "team": "Garee",
+    "contact": "Quunnama",
+    "light_mode": "Ifa",
+    "dark_mode": "Dukkana",
+    "switch_to_amh": "Gara Amariffaatti jijjiiri",
+    "switch_to_en": "Gara Ingiliffaatti jijjiiri"
+  },
+  "hero": {
+    "badge": "Oomishoota Baltinaa Qulqulluu",
+    "title_1": "Qonna ",
+    "title_2": "Humniisuu",
+    "title_3": "، Nyaata Qulqullina Qabu Dhiyeessuu",
+    "subtitle": "Oomishoota qonnaa fi nyaata adeemsifame Itiyoophiyaa isa qulqulluu dhandhamaa. Qonna keenya irraa gara maaddii keessaniitti.",
+    "explore": "Oomishoota Ilaalladhu",
+    "contact_us": "Nu Quunnamaa"
+  },
+  "home": {
+    "about_preview": {
+      "title": "Waa'ee Matinsun",
+      "desc": "Baltinaa PLC jalatti kan galmaa'e Matinsun, qulqullina, kalaqaa fi gabaa addunyaatiin qonna Itiyoophiyaa guddisuuf hojjeta.",
+      "cta": "Dubbisi"
+    },
+    "products_highlight": {
+      "title": "Oomishoota Keenya Akka Malee",
+      "subtitle": "Oomishoota Baltinaa dhandhama dhugaa fi qulqullina addaattiin oomishaman.",
+      "cta": "Hunda Ilaali",
+      "categories": {
+        "spices": "Mimmixaa fi Qammaa",
+        "grains": "Midhaan",
+        "processed": "Nyaata Adeemsifame"
+      }
+    },
+    "business_expansion": {
+      "title": "Baballina Daldaa Addunyaa",
+      "subtitle": "Qonna naannoo keenyaa gabaa addunyaa waliin walitti hidhuu.",
+      "export_title": "Al-ergee",
+      "export_desc": "Oomishoota qonnaa Itiyoophiyaa qulqulluu gabaa addunyaatiif dhiyeessuu.",
+      "import_title": "Al-galchee",
+      "import_desc": "Meeshaalee qonnaa fi teeknooloojii oomishaa biyya alaatii galchuu.",
+      "logistics_title": "Loojistiiksii",
+      "logistics_desc": "Adeemsa dhiyeessaa qonna irraa hanga mamsaa hunda mirkaneessuu."
+    },
+    "production_process": {
+      "title": "Adeemsa Oomishaa Keenya",
+      "subtitle": "Sanyii irraa hanga gabaatti qulqullina hunda eegna.",
+      "step1_title": "Madda",
+      "step1_desc": "Qonnaan bultoota naannoo waliin hojjechuu.",
+      "step2_title": "Qulqullina",
+      "step2_desc": "Laabiraatooriidhaan qulqullina mirkaneessuu.",
+      "step3_title": "Adeemsisuu",
+      "step3_desc": "Bakka qulqullina qabutti nyaata qopheessuu.",
+      "step4_title": "Samsuu",
+      "step4_desc": "Nyaata akka hin badneef haalaan samsuu."
+    },
+    "cta": {
+      "title": "Nu Waliin Hojjechuuf Qophiidhaa?",
+      "subtitle": "Oomisha qonnaa Itiyoophiyaa addunyaaf dhiyeessuuf nu waliin ta'aa.",
+      "contact": "Nu Quunnamaa",
+      "call": "Amma Bilbilaa"
+    }
+  },
+  "footer": {
+    "intro": "Qonna Humniisuu, Nyaata Qulqullina Qabu Dhiyeessuu. Baltinaa PLC jalatti galmaa'e.",
+    "links_title": "Liinkii Ariifachiisaa",
+    "business_title": "Bakka Daldaa",
+    "contact_title": "Nu Quunnamaa",
+    "areas": {
+      "export": "Al-ergee Qonnaa",
+      "import": "Meeshaa Galchuu",
+      "logistics": "Loojistiiksii",
+      "manufacturing": "Oomisha Naannoo"
+    },
+    "address": "Magaalaa Sheger – Kutaa Magaalaa Galaan, Itiyoophiyaa",
+    "copyright": "Mirgi hundi eegalamadha."
+  },
+  "about": {
+    "badge": "Eenyu Nu'i",
+    "title_1": "Waa'ee ",
+    "title_2": "Matinsun.",
+    "subtitle": "Baltinaa PLC jalatti galmaa'e. Qulqullinaa fi kalaqaan qonna Itiyoophiyaa guddisuuf kan hojjennu.",
+    "overview": {
+      "tag": "Ibsa Kaampaanii",
+      "title": "Gurgurtaa fi Oomisha Qonnaa Matinsun",
+      "p1_bold": "Baltinaa PLC jalatti kan galmaa'e",
+      "p1_rest": "، Matinsun qonna Itiyoophiyaa irratti kaampaanii beekamaadha.",
+      "hub_title": "Wajjiira Inni Guddaa",
+      "hub_desc_1": "Magaalaa ",
+      "hub_desc_bold": "Sheger – Kutaa Magaalaa Galaan",
+      "hub_desc_2": " keessatti argama."
+    },
+    "mission": {
+      "title": "Ergaa Keenya",
+      "desc": "Oomishoota qonnaa fi nyaata qulqulluu dhiyeessuun qonnaan bultoota naannoo humniisuu."
+    },
+    "vision": {
+      "title": "Mul'ata Keenya",
+      "desc": "Baha Afriikaatti dhiyeessaa nyaataa isa amanamaa ta'uu."
+    },
+    "impact": {
+      "global": "Addunyaa",
+      "export": "Al-ergee",
+      "quality": "100%",
+      "assured": "Qulqullina"
+    },
+    "cta": {
+      "title": "Nu Waliin Hojjedhaa.",
+      "desc": "Qulqullina Matinsun ilaalladhaa."
+    },
+    "values": {
+      "title": "Ammantee Keenya",
+      "desc": "Adeemsa hojii keenyaa kanneen nuuf murteessan.",
+      "list": {
+        "quality": { "title": "Qulqullina", "desc": "Hojiin keenya hundi qulqullina qaba." },
+        "growth": { "title": "Guddina", "desc": "Qonna ammayyeessuu." },
+        "community": { "title": "Hawaasa", "desc": "Qonnaan bultoota naannoo deeggaruu." },
+        "innovation": { "title": "Kalaqa", "desc": "Teeknooloojii haaraa fayyadamuu." },
+        "transparency": { "title": "Iftooma", "desc": "Hojiin keenya hundi ifadha." },
+        "trust": { "title": "Amanamu", "desc": "Maamiltoota keenya waliin amantaa uumuun." }
+      }
+    }
+  },
+  "products": {
+    "badge": "Qulqullina",
+    "title_1": "Oomishoota ",
+    "title_2": "Keenya",
+    "subtitle": "Oomishoota qonnaa Itiyoophiyaa qulqullina addunyaatiin samsaman.",
+    "search_placeholder": "Barbaadi...",
+    "no_results": "Hin argamne",
+    "no_results_desc": "Irra deebi'ii barbaadi.",
+    "quick_view": "Ilaalladhu",
+    "select_size": "Hamma Samsaa",
+    "clear_filters": "Haqi",
+    "categories": {
+      "all": "Hunda",
+      "spices": "Mimmixaa",
+      "flours": "Daakuu",
+      "traditional": "Aadaa"
+    },
+    "items": {
+      "berbere": { "name": "Matisun Berbere", "desc": "Berberee Itiyoophiyaa qulqulluu." },
+      "shiro": { "name": "Matisun Shiro", "desc": "Daakuu Shiroo mimate." },
+      "bula": { "name": "Matisun Bula", "desc": "Bulaa qulqulluu." },
+      "beso": { "name": "Matisun Beso", "desc": "Daakuu garbuu qola'e." },
+      "mitmita": { "name": "Matisun Mitmita", "desc": "Mimmixaa gubbu." },
+      "atmit": { "name": "Matisun Atmit", "desc": "Nyaata kofa'e." },
+      "abish": { "name": "Matisun Abish", "desc": "Daakuu abishii." }
+    },
+    "quality": {
+      "title": "Ulaagaa Matinsun",
+      "desc": "Oomishi keenya hundi qulqullina gabaa addunyaa ni guuta.",
+      "p1": { "title": "100% Dhugaa", "desc": "Qonnaan bultoota irraa kan dhufe." },
+      "p2": { "title": "Qulqullina", "desc": "Bakka qulqullina qabutti oomishame." },
+      "p3": { "title": "Al-ergeef", "desc": "Gabaa addunyaatiif qophaa'e." }
+    },
+    "cta": {
+      "title": "Dhiyeessii Guddaaf?",
+      "desc": "Gatii fi odeeffannoo dabalataaf nu quunnamaa.",
+      "button": "Gatii Gaafadhu"
+    }
+  },
+  "business": {
+    "badge": "Ogummaa Keenya",
+    "title_1": "Bakka ",
+    "title_2": "Daldaa",
+    "subtitle": "Maldhee daldaa keenya ilaalladhaa.",
+    "areas": {
+      "export": {
+        "title": "Al-ergee Qonnaa",
+        "desc": "Oomishoota Itiyoophiyaa addunyaaf dhiyeessuu.",
+        "items": {
+          "coffee": "Buna", 
+          "oilseeds": "Sanyii zayitaa", 
+          "pulses": "Baaqilaa", 
+          "processed": "Oomishoota adeemsifaman"
+        },
+        "points": ["Gabaa Addunyaa", "Qulqullina", "Nageenya", "Qonnaan Bultoota"]
+      },
+      "import": {
+        "title": "Meeshaa Galchuu",
+        "desc": "Meeshaalee qonnaa biyya alaatii galchuu.",
+        "items": {
+          "machinery": "Maashinoota qonnaa",
+          "herbicides": "Qoricha",
+          "pesticides": "Qoricha baal'ee",
+          "seeds": "Sanyii",
+          "fertilizers": "Xaa'oo",
+          "irrigation": "Mishinoo"
+        },
+        "points": ["Maashinoota", "Sanyii", "Xaa'oo", "Teeknooloojii"]
+      },
+      "manufacturing": {
+        "title": "Oomisha Naannoo",
+        "desc": "Nyaata baay'ee qopheessuu.",
+        "items": {
+          "hygienic": "Qulqullina",
+          "packaging": "Samsaa",
+          "qa": "Qulqullina Mirkaneessuu",
+          "value": "Gatii Dabalataa"
+        },
+        "points": ["Qulqullina", "Samsaa", "Mirkaneessuu", "Gatii Dabalataa"]
+      },
+      "logistics": {
+        "title": "Loojistiiksii",
+        "desc": "Adeemsa dhiyeessaa hojjachuu.",
+        "content": "Dhiyeessii ariifachiisaa fi amansiisaa ni hojjennu.",
+        "items": {
+          "cold": "Kuusaa qabbaneessaa",
+          "fleet": "Konkolaataa",
+          "delivery": "Dhiyeessii",
+          "tracking": "Hordoffii"
+        },
+        "points": ["Kuusaa", "Konkolaataa", "Dhiyeessii", "Hordoffii"]
+      }
+    },
+    "show_more": "Baay'isee",
+    "show_less": "Xiqqaatu",
+    "consult_cta": {
+      "title": "Hojii Jalqabuuf?",
+      "desc": "Garee keenya waliin mari'adhaa.",
+      "button": "Nu Mari'isiisaa"
+    },
+    "landscaping": {
+      "title": "Misooma Naannoo",
+      "desc": "Naannoo jireenyaa bareechisuu.",
+      "points": [
+        "Karoora misoomaa",
+        "Misooma bosonaa",
+        "Dhaaba mukkeenii",
+        "Mishinoo",
+        "Bareedina naannoo"
+      ]
+    },
+    "consulting": {
+      "title": "Mari'annoo Qonnaa",
+      "desc": "Qonna irratti gorsa ni kennina.",
+      "points": [
+        "Bulchiinsa qonnaa",
+        "Filannoo sanyii",
+        "Bulchiinsa bishaanii",
+        "Nyaata qopheessuu",
+        "Gorsa daldaa"
+      ]
+    }
+  },
+  "production": {
+    "badge": "Sanyii irraa hanga Gabaatti",
+    "title_1": "Adeemsa ",
+    "title_2": "Oomishaa",
+    "title_3": " ",
+    "subtitle": "Qulqullina qonnaa Itiyoophiyaa teeknooloojii ammayyaa waliin.",
+    "phase": "Sadarkaa",
+    "steps": {
+      "selection": { "title": "Filachuu", "desc": "Sanyii filachuu." },
+      "cleaning": { "title": "Qulqulleessuu", "desc": "Haalaan qulqulleessuu." },
+      "roasting": { "title": "Waaduu", "desc": "Dhandhamni akka hin badneef." },
+      "grinding": { "title": "Daakuu", "desc": "Maashiniin daakuu." },
+      "quality": { "title": "Qulqullina Eeguu", "desc": "Qulqullina mirkaneessuu." },
+      "packaging": { "title": "Samsuu", "desc": "Samsaa qulqulluu." },
+      "distribution": { "title": "Raabsuu", "desc": "Dhiyeessii hundaaf." }
+    },
+    "process": {
+      "title": "Adeemsa Oomishaa",
+      "subtitle": "Sadarkaa 7 qulqullina mirkaneessu."
+    },
+    "qc": {
+      "badge": "Gidduu hin gallu",
+      "title": "Qulqullina Mirkaneessuu",
+      "desc": "Oomishi hundi laabiraatooriitti qoratama.",
+      "points": ["Mirkaneessa ISO", "Samsaa ammayyaa", "Kuusaa qulqulluu", "Qorannoo yeroo"],
+      "export_grade": "100% Al-ergeef",
+      "standards": "Ulaagaa EU & US"
+    },
+    "sustain": {
+      "title": "Itti fufiinsaa fi Orgaaniik",
+      "desc": "Naannoo eeguu waliin.",
+      "water": { "title": "Bishaan Qusachuu", "desc": "Bishaan qusachuu." },
+      "organic": { "title": "100% Orgaaniik", "desc": "Sanyii orgaaniikii." },
+      "packaging": { "title": "Eco-Samsaa", "desc": "Samsaa naannoo hin miine." }
+    },
+    "cta": {
+      "title": "Dhandhama Matinsun",
+      "desc": "Oomishoota keenya yaaluuf qophiidhaa?"
+    }
+  },
+  "team": {
+    "badge": "Namoota Keenya",
+    "title_1": "Miriithii ",
+    "title_2": "fi ",
+    "title_3": "Garee",
+    "subtitle": "Namoota ogummaa fi beekumsa qaban.",
+    "leadership_title": "Miriithii",
+    "divisions_title": "Kutaa Hojii",
+    "divisions_subtitle": "Ogummaa adda addaa kan qaban.",
+    "roles": {
+      "founder": "Dhundhessaa",
+      "board": "Boordii",
+      "general_manager": "Bulchaa Ol'aanaa",
+      "executive": "Wajjiira Bulchiinsaa",
+      "deputy_manager": "Itti-aanaa Bulchaa",
+      "operations_hq": "Hojii",
+      "ops_supervisors": "To'attoota",
+      "quality_control": "To'ataa Qulqullinaa",
+      "sales_marketing": "Gurgurtaa",
+      "digital_marketing": "Diijitaal Maarkeetiing",
+      "logistics": "Loojistiiksii",
+      "support": "Deeggartoota"
+    },
+    "culture": {
+      "title": "Jaalalaan. Qulqullinaan.",
+      "desc": "Hojiin keenya hundi qulqullina irratti hundaa'a.",
+      "points": {
+        "global": "Ilaalcha Addunyaa",
+        "global_desc": "Gabaa addunyaa baruu.",
+        "community": "Hawaasa Keenya",
+        "community_desc": "Qonnaan bultoota humniisuu."
+      }
+    },
+    "cta": {
+      "title": "Nu Waliin Hojjedhaa",
+      "desc": "Garee keenya quunnamaa."
+    }
+  },
+  "contact": {
+    "title": "Nu Quunnamaa",
+    "subtitle": "Yeroo hunda isin quunnamuuf qophiidhaa.",
+    "details_title": "Odeeffannoo Quunnamaa",
+    "hq_title": "Wajjiira Keenya",
+    "hq_address": "Magaalaa Sheger – Kutaa Magaalaa Galaan, Itiyoophiyaa",
+    "phone_title": "Bilbila",
+    "email_title": "Imeeyilii",
+    "whatsapp_cta": "WhatsApp irratti mari'adhu",
+    "whatsapp_subtitle": "Deebii ariifachiisaaf",
+    "form_title": "Ergaa Ergi",
+    "full_name": "Maqaa Guutuu",
+    "full_name_placeholder": "John Doe",
+    "email": "Imeeyilii",
+    "email_placeholder": "john@example.com",
+    "phone": "Bilbila",
+    "phone_placeholder": "+251...",
+    "subject": "Dhimma",
+    "subject_options": {
+      "bulk": "Gurgurtaa Guddaa",
+      "local": "Raabsa Naannoo",
+      "support": "Deeggarsa",
+      "careers": "Hojii"
+    },
+    "message": "Ergaa",
+    "message_placeholder": "Akkaamitti isin gargaaruu dandeenya?",
+    "send_button": "Ergaa Ergi",
+    "sending": "Ergamaa jira...",
+    "success_message": "Galatoomaa! Ergaan keessan ergamera.",
+    "error_message": "Dogoggorri uumameera. Irra deebi'ii yaali.",
+    "validation": {
+      "required": "Iddoon kun duwwaa ta'uu hin qabu",
+      "invalid_email": "Imeeyilii sirrii miti",
+      "invalid_phone": "Bilbila sirrii miti"
+    }
+  },
+  "chat": {
+    "title": "Matinsun AI",
+    "online": "HOJII IRRATTA",
+    "assistant": "AI Gargaaraa",
+    "teaser_msg": "Matinsun AI gaafadhu...",
+    "placeholder": "Gaaffii gaafadhu...",
+    "welcome_msg": "Akkam! Maal isin gargaaruu dandeenya?",
+    "error_msg": "Dogoggorri quunnamaa uumameera."
+  }
+}

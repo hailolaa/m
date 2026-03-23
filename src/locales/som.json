@@ -1,0 +1,377 @@
+{
+  "nav": {
+    "home": "Guriga",
+    "about": "Nagu Saabsan",
+    "products": "Alaabta",
+    "business": "Aagga Ganacsiga",
+    "business_areas": "Aagga Ganacsiga",
+    "production": "Waxsoosaarka",
+    "team": "Kooxda",
+    "contact": "Xiriirka",
+    "light_mode": "Habka Iftiinka",
+    "dark_mode": "Habka Madow",
+    "switch_to_amh": "U beddel Amhaari",
+    "switch_to_en": "U beddel Ingiriis"
+  },
+  "hero": {
+    "badge": "Alaabta Baltina ee Tayada Sare leh",
+    "title_1": "Awoodsiinta ",
+    "title_2": "Beeraha",
+    "title_3": ", Bixinta Cunto Tayo leh",
+    "subtitle": "Khibrad u yeelo beeraha Itoobiya ee ugu wanaagsan iyo waxsoosaarka cuntada. Beerahayaga toos ugu socota miiskaaga.",
+    "explore": "Baadh Alaabta",
+    "contact_us": "Nala Soo Xiriir"
+  },
+  "home": {
+    "about_preview": {
+      "title": "Ku Saabsan Matinsun",
+      "desc": "Matinsun oo ka diiwaan gashan Baltina PLC, waxay u go'antahay ballaarinta beeraha Itoobiya iyadoo loo marayo tayo, cusboonaan, iyo dhoofinta caalamiga ah.",
+      "cta": "Akhri Wax Badan"
+    },
+    "products_highlight": {
+      "title": "Alaabtayada Tayada Sare leh",
+      "subtitle": "Baro alaabta Baltina ee loo farsameeyay dhadhan dhab ah iyo tayo gaar ah.",
+      "cta": "Eeg Dhammaan Alaabta",
+      "categories": {
+        "spices": "Dhadhanka & Xawaashka",
+        "grains": "Badarka & Firida",
+        "processed": "Cuntooyinka La Farsameeyay"
+      }
+    },
+    "business_expansion": {
+      "title": "Ballaarinta Ganacsiga Caalamiga ah",
+      "subtitle": "Isku xirka heerka sare ee beeraha maxaliga ah iyo suuqyada caalamiga ah.",
+      "export_title": "Dhoofinta",
+      "export_desc": "Bixinta alaabta beeraha Itoobiya ee tayada leh ee suuqyada caalamiga ah.",
+      "import_title": "Soo Dejinta",
+      "import_desc": "Keenista agabka beeraha iyo mashiinnada farsamaynta ee tayada leh.",
+      "logistics_title": "Saadka",
+      "logistics_desc": "Hubinta maareynta silsiladda saadka ee hufan."
+    },
+    "production_process": {
+      "title": "Habkayaga Waxsoosaarka",
+      "subtitle": "Laga soo bilaabo abuurka ilaa khaanadda, habkayagu wuxuu xaqiijinayaa tayo aan tanaasul lahayn.",
+      "step1_title": "Soo Helida",
+      "step1_desc": "La shaqaynta beeralayda maxaliga ah ee agabka ugu fiican.",
+      "step2_title": "Hubinta Tayada",
+      "step2_desc": "Baadhitaanka shaybaadhka ee adag.",
+      "step3_title": "Farsamaynta",
+      "step3_desc": "Farsamaynta cuntada ee nadaafadda leh.",
+      "step4_title": "Baakaynta",
+      "step4_desc": "Baakayn ammaan ah oo loogu talagalay cimri dherer."
+    },
+    "cta": {
+      "title": "Ma Diyaar u Tahay inaad Nala Shaqayso?",
+      "subtitle": "Nagu soo biir keenista alaabta beeraha Itoobiya ee tayada leh adduunka.",
+      "contact": "Nala Soo Xiriir",
+      "call": "Hadda Soo Wac"
+    }
+  },
+  "footer": {
+    "intro": "Awoodsiinta Beeraha, Bixinta Cunto Tayo leh. Ka diiwaan gashan Baltina PLC.",
+    "links_title": "Xiriirinta Degdegga ah",
+    "business_title": "Aagga Ganacsiga",
+    "contact_title": "Nala Soo Xiriir",
+    "areas": {
+      "export": "Dhoofinta Beeraha",
+      "import": "Soo Dejinta Agabka",
+      "logistics": "Saadka & Qaybinta",
+      "manufacturing": "Waxsoosaarka Maxaliga ah"
+    },
+    "address": "Magaalada Sheger – Degmada Gelan, Itoobiya",
+    "copyright": "Dhammaan xuquuqaha waa la dhowray."
+  },
+  "about": {
+    "badge": "Yaan Nahay",
+    "title_1": "Ku Saabsan ",
+    "title_2": "Matinsun.",
+    "subtitle": "Looga diiwaan gashan Baltina PLC. Horumarinta beeraha Itoobiya iyadoo loo marayo tayo iyo cusboonaan.",
+    "overview": {
+      "tag": "Dulmarka Shirkadda",
+      "title": "Matinsun Iibka Alaabta Beeraha & Waxsoosaarka",
+      "p1_bold": "Ka diiwaan gashan Baltina PLC",
+      "p1_rest": ", Matinsun waxay safka hore kaga jirtaa heerka sare ee beeraha.",
+      "hub_title": "Xarunta Qaybta Farsamaynta",
+      "hub_desc_1": "Waxay ku taal ",
+      "hub_desc_bold": "Magaalada Sheger – Degmada Gelan",
+      "hub_desc_2": "."
+    },
+    "mission": {
+      "title": "Hadafkayaga",
+      "desc": "Inaan soo saarno oo aan qaybinno alaabta beeraha iyo cuntada farsameysan ee tayada ugu wanaagsan."
+    },
+    "vision": {
+      "title": "Aragtidayada",
+      "desc": "Inaan noqono calaamadda ganacsiga beeraha ee ugu horreysa ee Bariga Afrika."
+    },
+    "impact": {
+      "global": "Caalamiga",
+      "export": "Dhoofinta",
+      "quality": "100%",
+      "assured": "Tayo la Hubiyay"
+    },
+    "cta": {
+      "title": "La Shaqee Heerka Sare.",
+      "desc": "Khibrad u yeelo heerka Matinsun ee dhoofinta beeraha iyo waxsoosaarka."
+    },
+    "values": {
+      "title": "Qiimayaasha Muhiimka ah",
+      "desc": "Tiirarka aasaasiga ah ee haga hawlgalladayada.",
+      "list": {
+        "quality": { "title": "Tayo Buuxda", "desc": "Ma jiraan wax tanaasul ah." },
+        "growth": { "title": "Koraal Joogto ah", "desc": "Beeraha saaxiibka la ah deegaanka." },
+        "community": { "title": "Bulshada Hore", "desc": "Awoodsiinta beeralayda maxaliga ah." },
+        "innovation": { "title": "Cusboonaysiinta", "desc": "Isticmaalka tignoolajiyada casriga ah." },
+        "transparency": { "title": "Hufnaan", "desc": "Waxsoosaar cad oo la raaci karo." },
+        "trust": { "title": "Aaminaadda Macmiilka", "desc": "Dhisidda xiriirro mustaqbal fog." }
+      }
+    }
+  },
+  "products": {
+    "badge": "Tayo Sare",
+    "title_1": "Alaabtayada ",
+    "title_2": "Tayada leh",
+    "subtitle": "Alaabta beeraha Itoobiya ee dhabta ah, loo baakadeeyay heerarka caalamiga ah.",
+    "search_placeholder": "Raadi alaabta...",
+    "no_results": "Wax alaab ah lama helin",
+    "no_results_desc": "Isku day inaad hagaajiso raadintaada.",
+    "quick_view": "Eeg Degdeg ah",
+    "select_size": "Dooro Cabbirka Baakada",
+    "clear_filters": "Nadiifi Shaandheeyayaasha",
+    "categories": {
+      "all": "Dhammaan",
+      "spices": "Xawaashka",
+      "flours": "Burka & Isku-darka",
+      "traditional": "Dhaqanka"
+    },
+    "items": {
+      "berbere": { "name": "Matisun Berbere", "desc": "Isku-darka xawaashka basbaaska leh ee Itoobiya." },
+      "shiro": { "name": "Matisun Meten Shiro", "desc": "Isku-darka burka xisbiga ee loo isticmaalo fuudka." },
+      "bula": { "name": "Matisun Bula", "desc": "Budada nafaqada leh ee laga soo saaro geedka Enset." },
+      "beso": { "name": "Matisun Beso", "desc": "Burka shaciirka la dubay, oo ah il tamar oo aad u fiican." },
+      "mitmita": { "name": "Matisun Mitmita", "desc": "Isku-darka xawaashka aadka u kulul." },
+      "atmit": { "name": "Matisun Oat Atmit", "desc": "Isku-darka boorashka ee nafaqada leh." },
+      "abish": { "name": "Matisun Abish Flour", "desc": "Burka hulbada ee caanka ku ah faa'iidooyinka caafimaadka." }
+    },
+    "quality": {
+      "title": "Heerka Matinsun",
+      "desc": "Alaab kasta waxay martaa baadhitaan adag.",
+      "p1": { "title": "100% Dhab ah", "desc": "Si toos ah looga keenay beeralayda Itoobiya." },
+      "p2": { "title": "Farsamaynta Nadaafadda leh", "desc": "Lagu farsameeyay xarunteena casriga ah." },
+      "p3": { "title": "Diyaar u ah Dhoofinta", "desc": "Loo baakadeeyay in lagu ilaaliyo cusbaanta." }
+    },
+    "cta": {
+      "title": "Ma waxaad raadinaysaa dhoofin badan?",
+      "desc": "Nala soo xiriir kooxdayada qiimaha iibka guud iyo saadka.",
+      "button": "Codso Qiimaha"
+    }
+  },
+  "business": {
+    "badge": "Khibradayada",
+    "title_1": "Aagga ",
+    "title_2": "Ganacsiga",
+    "subtitle": "Baro noocyada kala duwan ee xalalka beeraha iyo ganacsiga.",
+    "areas": {
+      "export": {
+        "title": "Dhoofinta Beeraha",
+        "desc": "Bixinta alaabta beeraha Itoobiya ee tayada leh.",
+        "items": {
+          "coffee": "Digirta Bunka", 
+          "oilseeds": "Saliidda (Sisin, Niger)", 
+          "pulses": "Digirta & Misirta", 
+          "processed": "Alaabta Baltina ee La Farsameeyay"
+        },
+        "points": ["Suuqa Caalamiga", "Dalagga Tayada leh", "Heerarka Nabadgelyada", "Beeralayda Joogtada ah"]
+      },
+      "import": {
+        "title": "Soo Dejinta Agabka",
+        "desc": "Keenista agabka beeraha iyo mashiinnada.",
+        "items": {
+          "machinery": "Mashiinnada Beeraha",
+          "herbicides": "Daawooyinka Dhirta",
+          "pesticides": "Daawooyinka Cayayaanka",
+          "seeds": "Abuurka",
+          "fertilizers": "Bacrimiyeyaasha",
+          "irrigation": "Nidaamyada Waraabka"
+        },
+        "points": ["Mashiinnada Casriga ah", "Abuurka Soo-saarka badan", "Bacrimiyeyaasha Organic", "Tignoolajiyada Waxsoosaarka"]
+      },
+      "manufacturing": {
+        "title": "Waxsoosaarka Maxaliga ah",
+        "desc": "Xarumaha casriga ah ee u beddelaya agabka alaabta dhammaatay.",
+        "items": {
+          "hygienic": "Farsamaynta Nadaafadda leh",
+          "packaging": "Baakaynta Casriga ah",
+          "qa": "Hubinta Tayada",
+          "value": "Kordhinta Qiimaha"
+        },
+        "points": ["Farsamaynta Nadaafadda", "Baakaynta Casriga", "Hubinta Tayada", "Kordhinta Qiimaha"]
+      },
+      "logistics": {
+        "title": "Saadka & Qaybinta",
+        "desc": "Hubinta maareynta silsiladda saadka ee hufan.",
+        "content": "Waxaan mudnaanta siinaa badbaadada, xawaaraha, iyo dabagalka.",
+        "items": {
+          "cold": "Kaydka Qabow",
+          "fleet": "Maareynta Gaadiidka",
+          "delivery": "Bixinta Waqtigeeda",
+          "tracking": "Dabagalka Inventory-ga"
+        },
+        "points": ["Kaydka Qabow", "Maareynta Gaadiidka", "Bixinta Waqtiga", "Dabagalka"]
+      }
+    },
+    "show_more": "Eeg Wax Badan",
+    "show_less": "Eeg Wax Ka Yar",
+    "consult_cta": {
+      "title": "Ma Diyaar u Tahay inaad Mashruuc Bilowdo?",
+      "desc": "Kooxdayadu waxay diyaar u yihiin inay bixiyaan heer sare.",
+      "button": "Nala Tasho"
+    },
+    "landscaping": {
+      "title": "Adeegyada Landscaping-ka",
+      "desc": "Waxaan bixinaa adeegyo landscaping oo xirfad leh.",
+      "points": [
+        "Naqshadeynta iyo qorsheynta",
+        "Horumarinta beerta",
+        "Beerista dhirta",
+        "Nidaamka waraabka",
+        "Hagaajinta deegaanka"
+      ]
+    },
+    "consulting": {
+      "title": "La-talinta Beeraha",
+      "desc": "Waxaan bixinaa adeegyo la-talin khibrad leh.",
+      "points": [
+        "Qorsheynta beerta",
+        "Xulashada dalagga",
+        "Maareynta biyaha",
+        "Maareynta goosashada kadib",
+        "Farsamaynta cuntada",
+        "La-talinta maalgashiga"
+      ]
+    }
+  },
+  "production": {
+    "badge": "Abuurka ilaa Khaanadda",
+    "title_1": "Nidaamka ",
+    "title_2": "Waxsoosaarka",
+    "title_3": " ",
+    "subtitle": "Xarumaha casriga ah ee isku daraya tayada Itoobiya iyo heerarka caalamiga ah.",
+    "phase": "Wejiga",
+    "steps": {
+      "selection": { "title": "Xulashada", "desc": "Xulashada gacanta ee agabka ugu fiican." },
+      "cleaning": { "title": "Nadaafadda", "desc": "Nidaamyada nadaafadda ee dhinacyo badan leh." },
+      "roasting": { "title": "Dubista", "desc": "Heerkulka la kantaroolay ee dubista." },
+      "grinding": { "title": "Shiididda", "desc": "Nidaamyada shiididda ee casriga ah." },
+      "quality": { "title": "Kontoolka Tayada", "desc": "Baadhitaanka shaybaadhka ee adag." },
+      "packaging": { "title": "Baakaynta", "desc": "Baakayn cadaadis leh oo nadaafad leh." },
+      "distribution": { "title": "Qaybinta", "desc": "Shabakadda saadka ee hufan." }
+    },
+    "process": {
+      "title": "Habkayaga Waxsoosaarka",
+      "subtitle": "Bilaabida 7-da tillaabo ee habkayaga waxsoosaarka."
+    },
+    "qc": {
+      "badge": "Tanaasul ma jiro",
+      "title": "Xakamaynta Tayada Casriga ah",
+      "desc": "Alaab kasta waxay martaa baadhitaan shaybaadh.",
+      "points": ["Habka ISO ee La Hubiyay", "Tignoolajiyada kala-soocidda", "Kaydinta cimilada", "Baadhitaanka maalinlaha ah"],
+      "export_grade": "100% Heerka Dhoofinta",
+      "standards": "Heerarka Midowga Yurub & Mareykanka"
+    },
+    "sustain": {
+      "title": "Joogto & Organic",
+      "desc": "Waxaan aaminsanahay inaan dib u siino dhulka.",
+      "water": { "title": "Kaydinta Biyaha", "desc": "Saldhigyada dhaqidda ee biyaha dib u isticmaala." },
+      "organic": { "title": "100% Supply Organic ah", "desc": "Laga keenay beeralayda isticmaala compost-ka dabiiciga ah." },
+      "packaging": { "title": "Eco-Baakaynta", "desc": "U guurista baakado biodegredable ah." }
+    },
+    "cta": {
+      "title": "Dhadhami Farqiga",
+      "desc": "Ma diyaar u tahay inaad khibrad u yeelato alaabtayada?"
+    }
+  },
+  "team": {
+    "badge": "Dadkayaga",
+    "title_1": "Hoggaanka ",
+    "title_2": "& ",
+    "title_3": "Kooxda",
+    "subtitle": "Beeralay khibrad leh oo Itoobiyaan ah.",
+    "leadership_title": "Hoggaanka Sare",
+    "divisions_title": "Qaybaha Waaxda",
+    "divisions_subtitle": "Khubarada takhasuska leh ee xaqiijinaya tayada.",
+    "roles": {
+      "founder": "Aasaasaha",
+      "board": "Guddiga Agaasinka",
+      "general_manager": "Maareeyaha Guud",
+      "executive": "Xafiiska Fulinta",
+      "deputy_manager": "Ku-xigeenka Maareeyaha",
+      "operations_hq": "Xarunta Hawlgallada",
+      "ops_supervisors": "Kormeerayaasha Hawlgallada",
+      "quality_control": "Saraakiisha Kontoolka Tayada",
+      "sales_marketing": "Iibka & Suuqgeynta",
+      "digital_marketing": "Suuqgeynta Dijitaalka ah",
+      "logistics": "Kooxda Saadka",
+      "support": "Shaqaalaha Taageerada"
+    },
+    "culture": {
+      "title": "Ku Socda Jacayl. Ku Midoobay Heer sare.",
+      "desc": "Dhaqankayagu wuxuu ku dhisan yahay barasho joogto ah iyo hufnaan.",
+      "points": {
+        "global": "Maskaxda Caalamiga ah",
+        "global_desc": "Fahamka suuqyada caalamiga ah.",
+        "community": "Bulshada Hore",
+        "community_desc": "Had iyo jeer awoodsiinta beeralayda maxaliga ah."
+      }
+    },
+    "cta": {
+      "title": "La Shaqee Kan Ugu Wanaagsan",
+      "desc": "Nala soo xiriir khubaradayada."
+    }
+  },
+  "contact": {
+    "title": "Nala Soo Xiriir",
+    "subtitle": "Waxaan rabnaa inaan ku maqalno.",
+    "details_title": "Faahfaahinta Xiriirka",
+    "hq_title": "Xarunteena Dhexe",
+    "hq_address": "Magaalada Sheger – Degmada Gelan, Itoobiya",
+    "phone_title": "Lambarka Taleefanka",
+    "email_title": "Cinwaanka Imeeyilka",
+    "whatsapp_cta": "Ku sheekayso WhatsApp",
+    "whatsapp_subtitle": "Jawaabo degdeg ah",
+    "form_title": "Soo Dir Weydiin",
+    "full_name": "Magaca oo Buuxa",
+    "full_name_placeholder": "John Doe",
+    "email": "Imeeyil",
+    "email_placeholder": "john@example.com",
+    "phone": "Taleefan",
+    "phone_placeholder": "+251...",
+    "subject": "Mawduuca",
+    "subject_options": {
+      "bulk": "Dalabka Badan / Dhoofinta",
+      "local": "Xaaladda Qaybinta Maxaliga ah",
+      "support": "Taageerada Guud",
+      "careers": "Shaqooyinka"
+    },
+    "message": "Farriinta",
+    "message_placeholder": "Sideen kuu caawin karnaa?",
+    "send_button": "Soo Dir Farriinta",
+    "sending": "Waa la dirayaa...",
+    "success_message": "Mahadsanid! Farriintaada waa la diray.",
+    "error_message": "Naga raali ahoow! Wax baa qaldamay.",
+    "validation": {
+      "required": "Meeshan waa loo baahan yahay",
+      "invalid_email": "Cinwaanka imeeyilka ma saxna",
+      "invalid_phone": "Lambarka taleefanka ma saxna"
+    }
+  },
+  "chat": {
+    "title": "Matinsun AI",
+    "online": "ONLINE",
+    "assistant": "Kaaliyaha AI",
+    "teaser_msg": "Weydii Matinsun AI...",
+    "placeholder": "Weydiin i weydii...",
+    "welcome_msg": "Haye! Ku soo dhawaada Matinsun. Sideen kuu caawin karaa?",
+    "error_msg": "Waan ka xumahay, dhibaato ayaa jirta hadda."
+  }
+}

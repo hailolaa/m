@@ -1,0 +1,377 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "about": "Matinsunについて",
+    "products": "製品一覧",
+    "business": "事業領域",
+    "business_areas": "事業領域",
+    "production": "生産",
+    "team": "チーム",
+    "contact": "お問い合わせ",
+    "light_mode": "ライトモード",
+    "dark_mode": "ダークモード",
+    "switch_to_amh": "アムハラ語に切り替え",
+    "switch_to_en": "英語に切り替え"
+  },
+  "hero": {
+    "badge": "プレミアム Baltina 製品",
+    "title_1": "農業の ",
+    "title_2": "力 ",
+    "title_3": "、品質を届ける",
+    "subtitle": "エチオピアの最高級の農産物と加工食品を体験してください。私たちの農場からあなたの食卓へ直接お届けします。",
+    "explore": "製品を見る",
+    "contact_us": "お問い合わせ"
+  },
+  "home": {
+    "about_preview": {
+      "title": "Matinsunについて",
+      "desc": "Baltina PLC傘下のMatinsunは、品質、革新、グローバルな輸出を通じてエチオピア農業を発展させています。",
+      "cta": "詳しく読む"
+    },
+    "products_highlight": {
+      "title": "プレミアム製品",
+      "subtitle": "本物の味と卓越した品質のために作られたBaltina製品の数々をご覧ください。",
+      "cta": "全製品を表示",
+      "categories": {
+        "spices": "スパイスと調味料",
+        "grains": "穀物",
+        "processed": "加工食品"
+      }
+    },
+    "business_expansion": {
+      "title": "グローバルな事業展開",
+      "subtitle": "現地の優れた農業とグローバル市場を結びつけます。",
+      "export_title": "輸出",
+      "export_desc": "プレミアムなエチオピア農産物を国際市場へ供給します。",
+      "import_title": "輸入",
+      "import_desc": "高品質な農業資材と加工機械を調達します。",
+      "logistics_title": "物流",
+      "logistics_desc": "効率的なサプライチェーン管理を保証します。"
+    },
+    "production_process": {
+      "title": "私たちの生産プロセス",
+      "subtitle": "種まきから店頭まで、私たちのプロセスは妥協のない品質を保証します。",
+      "step1_title": "調達",
+      "step1_desc": "最高の原材料を求めて、地元の農家と提携しています。",
+      "step2_title": "品質チェック",
+      "step2_desc": "厳格なラボテスト。",
+      "step3_title": "加工",
+      "step3_desc": "最先端の衛生的な食品加工。",
+      "step4_title": "包装",
+      "step4_desc": "鮮度を保つための安全な包装。"
+    },
+    "cta": {
+      "title": "パートナーになりませんか？",
+      "subtitle": "最高級のエチオピア農産物を世界に届けるために、私たちと一緒に働きましょう。",
+      "contact": "お問い合わせ",
+      "call": "今すぐ電話"
+    }
+  },
+  "footer": {
+    "intro": "農業を力強く、高品質な食品をお届けします。Baltina PLC登録。",
+    "links_title": "クイックリンク",
+    "business_title": "事業領域",
+    "contact_title": "お問い合わせ",
+    "areas": {
+      "export": "農業輸出",
+      "import": "資材輸入",
+      "logistics": "物流・配送",
+      "manufacturing": "国内製造"
+    },
+    "address": "エチオピア、シェゲル市 ゲラン地区",
+    "copyright": "All rights reserved."
+  },
+  "about": {
+    "badge": "私たちについて",
+    "title_1": "About ",
+    "title_2": "Matinsun.",
+    "subtitle": "Baltina PLC傘下。品質と革新を通じてエチオピア農業を牽引します。",
+    "overview": {
+      "tag": "会社概要",
+      "title": "Matinsun 農産物販売・製造",
+      "p1_bold": "Baltina PLC登録",
+      "p1_rest": "、Matinsunは農業の卓越性の最前線に立っています。",
+      "hub_title": "本社・加工拠点",
+      "hub_desc_1": "戦略上の立地 ",
+      "hub_desc_bold": "シェゲル市 ゲラン地区",
+      "hub_desc_2": "."
+    },
+    "mission": {
+      "title": "ミッション",
+      "desc": "最高品質の農産物と加工食品を生産・流通させ、世界標準を高めること。"
+    },
+    "vision": {
+      "title": "ビジョン",
+      "desc": "東アフリカで最も信頼され、業界をリードするアグリビジネスブランドになること。"
+    },
+    "impact": {
+      "global": "グローバル",
+      "export": "輸出実績",
+      "quality": "100%",
+      "assured": "品質保証"
+    },
+    "cta": {
+      "title": "卓越した品質を共に。",
+      "desc": "Matinsunの基準を体験してください。"
+    },
+    "values": {
+      "title": "コアバリュー",
+      "desc": "私たちの活動の指針となる基本的な柱。",
+      "list": {
+        "quality": { "title": "絶対的な品質", "desc": "妥協はありません。" },
+        "growth": { "title": "持続可能な成長", "desc": "環境に配慮した農業。" },
+        "community": { "title": "コミュニティ第一", "desc": "地元の農家への支援。" },
+        "innovation": { "title": "革新", "desc": "最新技術の活用。" },
+        "transparency": { "title": "透明性", "desc": "追跡可能な生産。" },
+        "trust": { "title": "顧客の信頼", "desc": "長期的な関係構築。" }
+      }
+    }
+  },
+  "products": {
+    "badge": "プレミアム品質",
+    "title_1": "厳選 ",
+    "title_2": "製品",
+    "subtitle": "本物のエチオピア農産物を、国際基準で加工しパッケージ化。",
+    "search_placeholder": "製品を検索...",
+    "no_results": "製品が見つかりませんでした",
+    "no_results_desc": "検索条件を変えてみてください。",
+    "quick_view": "クイックビュー",
+    "select_size": "サイズを選択",
+    "clear_filters": "フィルターをクリア",
+    "categories": {
+      "all": "全て",
+      "spices": "スパイス",
+      "flours": "粉末類",
+      "traditional": "伝統食品"
+    },
+    "items": {
+      "berbere": { "name": "Matisun ベルベレ", "desc": "エチオピアの辛み豊かなスパイスミックス。" },
+      "shiro": { "name": "Matisun シロ粉", "desc": "スパイスを効かせたひよこ豆の粉末。" },
+      "bula": { "name": "Matisun ブラ", "desc": "エンセーテから抽出された栄養パウダー。" },
+      "beso": { "name": "Matisun ベソ", "desc": "焙煎した大麦粉。優れたエネルギー源。" },
+      "mitmita": { "name": "Matisun ミトミッタ", "desc": "非常に辛い伝統的なスパイスブレンド。" },
+      "atmit": { "name": "Matisun オートアトミット", "desc": "栄養価の高いオート麦の粥用粉末。" },
+      "abish": { "name": "Matisun アビッシュ粉", "desc": "健康効果の高いフェヌグリーク粉末。" }
+    },
+    "quality": {
+      "title": "Matinsun基準",
+      "desc": "すべての製品が、厳しい輸出基準をクリアしています。",
+      "p1": { "title": "100% 本物", "desc": "提携農家から直接調達。" },
+      "p2": { "title": "衛生的な加工", "desc": "最新の施設で加工されています。" },
+      "p3": { "title": "輸出対応", "desc": "鮮度を保つパッケージ。" }
+    },
+    "cta": {
+      "title": "大量輸出のご相談",
+      "desc": "卸売価格とロジスティクスについては、チームにお問い合わせください。",
+      "button": "見積もりを依頼"
+    }
+  },
+  "business": {
+    "badge": "私たちの専門知識",
+    "title_1": "事業 ",
+    "title_2": "領域",
+    "subtitle": "包括的な農業ソリューションをご覧ください。",
+    "areas": {
+      "export": {
+        "title": "農業輸出",
+        "desc": "エチオピア農産物を世界へお届けします。",
+        "items": {
+          "coffee": "生コーヒー豆", 
+          "oilseeds": "油糧種子", 
+          "pulses": "豆類", 
+          "processed": "Baltina 加工製品"
+        },
+        "points": ["グローバル市場", "最高品質", "安全性", "サステナビリティ"]
+      },
+      "import": {
+        "title": "資材輸入",
+        "desc": "最新の農機具や資材の調達。",
+        "items": {
+          "machinery": "農業機械",
+          "herbicides": "除草剤",
+          "pesticides": "殺虫剤",
+          "seeds": "高収量種子",
+          "fertilizers": "高度肥料",
+          "irrigation": "灌漑システム"
+        },
+        "points": ["機械化", "高収量", "バイオ肥料", "テクノロジー"]
+      },
+      "manufacturing": {
+        "title": "国内製造",
+        "desc": "原材料をプレミアムな製品へ加工。",
+        "items": {
+          "hygienic": "衛生管理",
+          "packaging": "高度な包装",
+          "qa": "品質保証",
+          "value": "付加価値"
+        },
+        "points": ["衛生", "包装", "品質", "付加価値"]
+      },
+      "logistics": {
+        "title": "物流・配送",
+        "desc": "効率的なサプライチェーン管理。",
+        "content": "安全性、スピード、追跡可能性を重視しています。",
+        "items": {
+          "cold": "コールドチェーン",
+          "fleet": "配送管理",
+          "delivery": "適時配送",
+          "tracking": "在庫追跡"
+        },
+        "points": ["コールドチェーン", "配車管理", "安全性", "トレース"]
+      }
+    },
+    "show_more": "もっと見る",
+    "show_less": "閉じる",
+    "consult_cta": {
+      "title": "プロジェクトを始めますか？",
+      "desc": "私たちのチームが対応いたします。",
+      "button": "相談する"
+    },
+    "landscaping": {
+      "title": "造園サービス",
+      "desc": "プロフェッショナルな造園設計と管理を提供します。",
+      "points": [
+        "ランドスケープデザイン",
+        "庭園整備・維持",
+        "植栽管理",
+        "灌漑システム設置",
+        "緑地美化"
+      ]
+    },
+    "consulting": {
+      "title": "農業・加工コンサルティング",
+      "desc": "専門的なコンサルティングサービスを提供しています。",
+      "points": [
+        "農場運営管理",
+        "作物選定",
+        "水・土壌管理",
+        "収穫後処理",
+        "加工技術",
+        "投資アドバイザリー"
+      ]
+    }
+  },
+  "production": {
+    "badge": "種から店頭まで",
+    "title_1": "生産 ",
+    "title_2": "プロ ",
+    "title_3": "セス",
+    "subtitle": "伝統の品質と現代の国際基準を融合。",
+    "phase": "フェーズ",
+    "steps": {
+      "selection": { "title": "選別", "desc": "厳選された原材料を手作業で選別。" },
+      "cleaning": { "title": "洗浄", "desc": "多段階の洗浄プロセス。" },
+      "roasting": { "title": "焙煎", "desc": "精密な温度管理。" },
+      "grinding": { "title": "粉砕", "desc": "均一な質感を目指します。" },
+      "quality": { "title": "品質管理", "desc": "厳格なラボテスト。" },
+      "packaging": { "title": "包装", "desc": "衛生的な真空包装。" },
+      "distribution": { "title": "流通", "desc": "効率的なネットワーク。" }
+    },
+    "process": {
+      "title": "生産プロセス",
+      "subtitle": "安全と味を保証する7つのステップ。"
+    },
+    "qc": {
+      "badge": "妥協なし",
+      "title": "最先端の品質管理",
+      "desc": "出荷前に厳格な検査を実施。",
+      "points": ["ISO 認証", "自動選別", "温湿度管理倉庫", "バッチ毎のテスト"],
+      "export_grade": "100% 輸出グレード",
+      "standards": "EU & US 基準適合"
+    },
+    "sustain": {
+      "title": "サステナブル＆オーガニック",
+      "desc": "大地への還元を信念としています。",
+      "water": { "title": "節水", "desc": "洗浄水の再利用。" },
+      "organic": { "title": "100% オーガニック供給", "desc": "自然農法の農家から調達。" },
+      "packaging": { "title": "エコ包装", "desc": "生分解性包装への移行。" }
+    },
+    "cta": {
+      "title": "味の違いを感じてください",
+      "desc": "輸出クオリティを体験しませんか？"
+    }
+  },
+  "team": {
+    "badge": "私たちのメンバー",
+    "title_1": "リー ",
+    "title_2": "ダーシップ ",
+    "title_3": "& チーム",
+    "subtitle": "エチオピアの農業を牽引するエキスパート。 ",
+    "leadership_title": "経営陣",
+    "divisions_title": "部門紹介",
+    "divisions_subtitle": "品質を守るスペシャリストたち。",
+    "roles": {
+      "founder": "創業者",
+      "board": "取締役会",
+      "general_manager": "ゼネラルマネージャー",
+      "executive": "役員室",
+      "deputy_manager": "副マネージャー",
+      "operations_hq": "オペレーション本部",
+      "ops_supervisors": "運営主任",
+      "quality_control": "品質管理責任者",
+      "sales_marketing": "営業・マーケティング",
+      "digital_marketing": "デジタルマーケティング",
+      "logistics": "物流チーム",
+      "support": "サポートスタッフ"
+    },
+    "culture": {
+      "title": "情熱。そして卓越した品質。",
+      "desc": "Matinsunの品質は、そこで働くスタッフの情熱そのものです。",
+      "points": {
+        "global": "グローバルマインド",
+        "global_desc": "国際市場を理解する。",
+        "community": "コミュニティ第一",
+        "community_desc": "農家への継続的な支援。"
+      }
+    },
+    "cta": {
+      "title": "最高のチームと共に",
+      "desc": "エキスパートにご相談ください。"
+    }
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "お気軽にご相談ください。",
+    "details_title": "連絡先",
+    "hq_title": "本社",
+    "hq_address": "エチオピア、シェゲル市",
+    "phone_title": "電話番号",
+    "email_title": "メールアドレス",
+    "whatsapp_cta": "WhatsAppでチャット",
+    "whatsapp_subtitle": "迅速に対応します",
+    "form_title": "お問い合わせフォーム",
+    "full_name": "お名前",
+    "full_name_placeholder": "田中 太郎",
+    "email": "メールアドレス",
+    "email_placeholder": "tanaka@example.com",
+    "phone": "電話番号",
+    "phone_placeholder": "+251...",
+    "subject": "件名",
+    "subject_options": {
+      "bulk": "大口注文 / 輸出について",
+      "local": "国内流通について",
+      "support": "一般的なサポート",
+      "careers": "採用情報"
+    },
+    "message": "メッセージ",
+    "message_placeholder": "ご用件をご記入ください。",
+    "send_button": "送信する",
+    "sending": "送信中...",
+    "success_message": "ありがとうございます。送信が完了しました。",
+    "error_message": "問題が発生しました。後でやり直してください。",
+    "validation": {
+      "required": "必須項目です",
+      "invalid_email": "メールアドレスが正しくありません",
+      "invalid_phone": "電話番号が正しくありません"
+    }
+  },
+  "chat": {
+    "title": "Matinsun AI",
+    "online": "オンライン",
+    "assistant": "AI アシスタント",
+    "teaser_msg": "Matinsun AIに質問する...",
+    "placeholder": "メッセージを入力...",
+    "welcome_msg": "こんにちは！Matinsunです。どのようなご用件でしょうか？",
+    "error_msg": "申し訳ありません。接続エラーが発生しました。"
+  }
+}

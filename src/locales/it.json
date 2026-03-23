@@ -1,0 +1,377 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Chi Siamo",
+    "products": "Prodotti",
+    "business": "Aree di Business",
+    "business_areas": "Aree di Business",
+    "production": "Produzione",
+    "team": "Team",
+    "contact": "Contatti",
+    "light_mode": "Modalità Chiara",
+    "dark_mode": "Modalità Scura",
+    "switch_to_amh": "Passa all'Amharico",
+    "switch_to_en": "Passa all'Inglese"
+  },
+  "hero": {
+    "badge": "Prodotti Baltina Premium",
+    "title_1": "Potenziare ",
+    "title_2": "l'Agricoltura",
+    "title_3": ", Fornire Qualità",
+    "subtitle": "Scopri i migliori prodotti agricoli e alimentari dell'Etiopia. Dalle nostre fattorie direttamente alla tua tavola.",
+    "explore": "Esplora i Prodotti",
+    "contact_us": "Contattaci"
+  },
+  "home": {
+    "about_preview": {
+      "title": "Informazioni su Matinsun",
+      "desc": "Registrata sotto Baltina PLC, Matinsun si dedica allo sviluppo dell'agricoltura etiope attraverso qualità, innovazione e portata globale.",
+      "cta": "Leggi di Più"
+    },
+    "products_highlight": {
+      "title": "I Nostri Prodotti Premium",
+      "subtitle": "Scopri la nostra gamma di prodotti Baltina, realizzati per un gusto autentico e una qualità eccezionale.",
+      "cta": "Visualizza Tutti i Prodotti",
+      "categories": {
+        "spices": "Spezie e Condimenti",
+        "grains": "Cereali e Granaglie",
+        "processed": "Alimenti Trasformati"
+      }
+    },
+    "business_expansion": {
+      "title": "Espansione Globale del Business",
+      "subtitle": "Collegare l'eccellenza agricola locale con i mercati globali.",
+      "export_title": "Esportazione",
+      "export_desc": "Fornitura di prodotti agricoli etiopi premium ai mercati internazionali.",
+      "import_title": "Importazione",
+      "import_desc": "Approvvigionamento di input agricoli e macchinari di lavorazione di alta qualità.",
+      "logistics_title": "Logistica",
+      "logistics_desc": "Garantire un'efficiente gestione della catena di approvvigionamento."
+    },
+    "production_process": {
+      "title": "Il Nostro Processo di Produzione",
+      "subtitle": "Dal seme allo scaffale, il nostro processo garantisce una qualità senza compromessi.",
+      "step1_title": "Sourcing",
+      "step1_desc": "Collaborazione con agricoltori locali per le migliori materie prime.",
+      "step2_title": "Controllo Qualità",
+      "step2_desc": "Rigorosi test di laboratorio per la conformità.",
+      "step3_title": "Lavorazione",
+      "step3_desc": "Lavorazione alimentare igienica e all'avanguardia.",
+      "step4_title": "Confezionamento",
+      "step4_desc": "Confezionamento sicuro per una conservazione prolungata."
+    },
+    "cta": {
+      "title": "Pronto a collaborare con noi?",
+      "subtitle": "Unisciti a noi per portare nel mondo prodotti agricoli etiopi di prima qualità.",
+      "contact": "Contattaci",
+      "call": "Chiama Ora"
+    }
+  },
+  "footer": {
+    "intro": "Potenziare l'Agricoltura, Fornire Qualità. Registrata sotto Baltina PLC.",
+    "links_title": "Link Rapidi",
+    "business_title": "Aree di Business",
+    "contact_title": "Contattaci",
+    "areas": {
+      "export": "Esportazione Agricola",
+      "import": "Importazione Input",
+      "logistics": "Logistica e Distribuzione",
+      "manufacturing": "Produzione Locale"
+    },
+    "address": "Sheger City – Gelan Sub City, Etiopia",
+    "copyright": "Tutti i diritti riservati."
+  },
+  "about": {
+    "badge": "Chi Siamo",
+    "title_1": "Informazioni su ",
+    "title_2": "Matinsun.",
+    "subtitle": "Registrata sotto Baltina PLC. Sviluppare l'agricoltura etiope con qualità e innovazione.",
+    "overview": {
+      "tag": "Panoramica Aziendale",
+      "title": "Vendita di Prodotti Agricoli e Produzione Matinsun",
+      "p1_bold": "Registrata sotto Baltina PLC",
+      "p1_rest": ", Matinsun è all'avanguardia dell'eccellenza agricola.",
+      "hub_title": "Sede Centrale e Centro di Lavorazione",
+      "hub_desc_1": "Situata strategicamente a ",
+      "hub_desc_bold": "Sheger City – Gelan Sub City",
+      "hub_desc_2": "."
+    },
+    "mission": {
+      "title": "La Nostra Missione",
+      "desc": "Produrre e distribuire prodotti agricoli e alimentari trasformati di altissima qualità."
+    },
+    "vision": {
+      "title": "La Nostra Visione",
+      "desc": "Essere il marchio di agrobusiness più affidabile dell'Africa orientale."
+    },
+    "impact": {
+      "global": "Globale",
+      "export": "Portata Export",
+      "quality": "100%",
+      "assured": "Qualità Assicurata"
+    },
+    "cta": {
+      "title": "Collabora con l'Eccellenza.",
+      "desc": "Scopri lo standard Matinsun."
+    },
+    "values": {
+      "title": "Valori Fondamentali",
+      "desc": "I pilastri fondamentali che guidano le nostre operazioni.",
+      "list": {
+        "quality": { "title": "Qualità Assoluta", "desc": "Nessun compromesso." },
+        "growth": { "title": "Crescita Sostenibile", "desc": "Agricoltura ecologica." },
+        "community": { "title": "La Comunità Prima di Tutto", "desc": "Potenziando gli agricoltori locali." },
+        "innovation": { "title": "Innovazione", "desc": "Tecnologia moderna." },
+        "transparency": { "title": "Trasparenza", "desc": "Produzione chiara e tracciabile." },
+        "trust": { "title": "Fiducia del Cliente", "desc": "Costruire relazioni a lungo termine." }
+      }
+    }
+  },
+  "products": {
+    "badge": "Qualità Premium",
+    "title_1": "I Nostri Prodotti ",
+    "title_2": "Premium",
+    "subtitle": "Autentici prodotti agricoli etiopi, lavorati secondo standard internazionali.",
+    "search_placeholder": "Cerca prodotti...",
+    "no_results": "Nessun Prodotto Trovato",
+    "no_results_desc": "Prova a modificare la ricerca.",
+    "quick_view": "Vista Rapida",
+    "select_size": "Seleziona Formato Confezione",
+    "clear_filters": "Cancella Filtri",
+    "categories": {
+      "all": "Tutti",
+      "spices": "Spezie",
+      "flours": "Farine",
+      "traditional": "Tradizionale"
+    },
+    "items": {
+      "berbere": { "name": "Matisun Berbere", "desc": "Miscela di spezie piccanti premium dell'Etiopia." },
+      "shiro": { "name": "Matisun Meten Shiro", "desc": "Farina di ceci speziata per stufati." },
+      "bula": { "name": "Matisun Bula", "desc": "Polvere nutritiva estratta dalla pianta Enset." },
+      "beso": { "name": "Matisun Beso", "desc": "Farina d'orzo tostata, ottima fonte di energia." },
+      "mitmita": { "name": "Matisun Mitmita", "desc": "Miscela di spezie extra piccante." },
+      "atmit": { "name": "Matisun Oat Atmit", "desc": "Miscela di avena altamente nutritiva." },
+      "abish": { "name": "Matisun Abish Flour", "desc": "Farina di fieno greco pura con molti benefici." }
+    },
+    "quality": {
+      "title": "Lo Standard Matinsun",
+      "desc": "Ogni prodotto è sottoposto a rigorosi controlli.",
+      "p1": { "title": "100% Autentico", "desc": "Direttamente dagli agricoltori locali." },
+      "p2": { "title": "Lavorazione Igienica", "desc": "Lavorato nelle nostre strutture moderne." },
+      "p3": { "title": "Pronto per l'Export", "desc": "Confezionato per preservare la freschezza." }
+    },
+    "cta": {
+      "title": "Espansione Bulk?",
+      "desc": "Forniamo prodotti agricoli etiopi premium in tutto il mondo.",
+      "button": "Richiedi un Preventivo"
+    }
+  },
+  "business": {
+    "badge": "Nostra Esperienza",
+    "title_1": "Aree di ",
+    "title_2": "Business",
+    "subtitle": "Scopri la nostra gamma di soluzioni agricole.",
+    "areas": {
+      "export": {
+        "title": "Esportazione Agricola",
+        "desc": "Fornitura di prodotti etiopi ai mercati internazionali.",
+        "items": {
+          "coffee": "Chicchi di Caffè", 
+          "oilseeds": "Semi Oleosi", 
+          "pulses": "Legumi e Lenticchie", 
+          "processed": "Prodotti Baltina Trasformati"
+        },
+        "points": ["Portata Globale", "Qualità Premium", "Sicurezza", "Agricoltura Sostenibile"]
+      },
+      "import": {
+        "title": "Importazione Input",
+        "desc": "Approvvigionamento di macchinari agricoli.",
+        "items": {
+          "machinery": "Macchinari Moderni",
+          "herbicides": "Erbicidi Ecologici",
+          "pesticides": "Pesticidi",
+          "seeds": "Sementi ad Alto Rendimento",
+          "fertilizers": "Fertilizzanti Avanzati",
+          "irrigation": "Sistemi di Irrigazione"
+        },
+        "points": ["Macchinari Moderni", "Sementi ad Alta Resa", "Fertilizzanti Bio", "Tecnologia"]
+      },
+      "manufacturing": {
+        "title": "Produzione Locale",
+        "desc": "Strutture che trasformano materie prime in prodotti di eccellenza.",
+        "items": {
+          "hygienic": "Lavorazione Igienica",
+          "packaging": "Confezionamento Avanzato",
+          "qa": "Certificazione Qualità",
+          "value": "Valore Aggiunto"
+        },
+        "points": ["Igiene", "Packaging", "Qualità", "Valore Aggiunto"]
+      },
+      "logistics": {
+        "title": "Logistica e Distribuzione",
+        "desc": "Gestione efficace della catena di approvvigionamento.",
+        "content": "Priorità alla sicurezza, velocità e tracciabilità.",
+        "items": {
+          "cold": "Catena del Freddo",
+          "fleet": "Gestione Flotta",
+          "delivery": "Consegna Puntuale",
+          "tracking": "Tracciamento"
+        },
+        "points": ["Freddo", "Flotta", "Puntualità", "Tracciamento"]
+      }
+    },
+    "show_more": "Mostra Altro",
+    "show_less": "Mostra Meno",
+    "consult_cta": {
+      "title": "Pronto per un nuovo progetto?",
+      "desc": "Il nostro team è pronto ad offrirti l'eccellenza.",
+      "button": "Contattaci"
+    },
+    "landscaping": {
+      "title": "Servizi di Paesaggistica",
+      "desc": "Servizi professionali di progettazione giardini.",
+      "points": [
+        "Progettazione e pianificazione",
+        "Sviluppo parchi",
+        "Piantumazione alberi",
+        "Impianti di irrigazione",
+        "Abbellimento aree verdi"
+      ]
+    },
+    "consulting": {
+      "title": "Consulenza Agricola",
+      "desc": "Offriamo servizi di consulenza esperta.",
+      "points": [
+        "Gestione aziende agricole",
+        "Selezione colture",
+        "Gestione idrica",
+        "Manejo post-raccolta",
+        "Trasformazione alimentare",
+        "Consulenza investimenti"
+      ]
+    }
+  },
+  "production": {
+    "badge": "Dal Seme allo Scaffale",
+    "title_1": "Il Nostro Processo di ",
+    "title_2": "Produzione",
+    "title_3": " ",
+    "subtitle": "Strutture che uniscono qualità tradizionale e standard moderni.",
+    "phase": "Fase",
+    "steps": {
+      "selection": { "title": "Selezione", "desc": "Selezione manuale delle migliori materie prime." },
+      "cleaning": { "title": "Pulizia", "desc": "Processi di pulizia multistadio." },
+      "roasting": { "title": "Tostatura", "desc": "Tostatura a temperatura controllata." },
+      "grinding": { "title": "Macinatura", "desc": "Sistemi di macinatura moderni." },
+      "quality": { "title": "Controllo Qualità", "desc": "Rigorosi test di laboratorio." },
+      "packaging": { "title": "Confezionamento", "desc": "Confezionamento igienico." },
+      "distribution": { "title": "Distribuzione", "desc": "Efficiente rete logistica." }
+    },
+    "process": {
+      "title": "Processo di Produzione",
+      "subtitle": "Un percorso in 7 fasi per garantire sicurezza e gusto."
+    },
+    "qc": {
+      "badge": "Zero Compromessi",
+      "title": "Controllo Qualità d'Avanguardia",
+      "desc": "Ogni prodotto è testato prima di lasciare l'azienda.",
+      "points": ["Certificato ISO", "Smistamento Automatico", "Stoccaggio Controllato", "Test Quotidiani"],
+      "export_grade": "100% Grado Export",
+      "standards": "Standard EU & US"
+    },
+    "sustain": {
+      "title": "Sostenibile e Biologico",
+      "desc": "Restituiamo alla terra ciò che ci dà.",
+      "water": { "title": "Risparmio Idrico", "desc": "Riciclo dell'acqua di lavaggio." },
+      "organic": { "title": "Offerta 100% Bio", "desc": "Da agricoltura biologica." },
+      "packaging": { "title": "Eco-Packaging", "desc": "Passaggio a imballaggi biodegradabili." }
+    },
+    "cta": {
+      "title": "Prova la Differenza",
+      "desc": "Pronto a scoprire la nostra qualità export?"
+    }
+  },
+  "team": {
+    "badge": "La Nostra Gente",
+    "title_1": "Nostra ",
+    "title_2": "Leadership ",
+    "title_3": "& Team",
+    "subtitle": "Esperti al servizio dell'eccellenza etiope.",
+    "leadership_title": "Leadership Esecutiva",
+    "divisions_title": "Dipartimenti",
+    "divisions_subtitle": "Specialisti che garantiscono la qualità.",
+    "roles": {
+      "founder": "Fondatore",
+      "board": "Consiglio Direttivo",
+      "general_manager": "Direttore Generale",
+      "executive": "Ufficio Esecutivo",
+      "deputy_manager": "Vice Direttore",
+      "operations_hq": "Operazioni",
+      "ops_supervisors": "Supervisori",
+      "quality_control": "Responsabili Qualità",
+      "sales_marketing": "Vendite e Marketing",
+      "digital_marketing": "Marketing Digitale",
+      "logistics": "Team Logistica",
+      "support": "Personale di Supporto"
+    },
+    "culture": {
+      "title": "Passione ed Eccellenza.",
+      "desc": "La qualità riflette le persone che lavorano con noi.",
+      "points": {
+        "global": "Mentalità Globale",
+        "global_desc": "Comprendere i mercati internazionali.",
+        "community": "Comunità Prima di Tutto",
+        "community_desc": "Supportare gli agricoltori locali."
+      }
+    },
+    "cta": {
+      "title": "Lavora con i Migliori",
+      "desc": "Contatta i nostri esperti."
+    }
+  },
+  "contact": {
+    "title": "Scrivici",
+    "subtitle": "Siamo felici di ascoltarti.",
+    "details_title": "Dettagli di Contatto",
+    "hq_title": "Sede Centrale",
+    "hq_address": "Sheger City – Gelan Sub City, Etiopia",
+    "phone_title": "Telefono",
+    "email_title": "Email",
+    "whatsapp_cta": "Chat su WhatsApp",
+    "whatsapp_subtitle": "Risposte istantanee",
+    "form_title": "Invia una Richiesta",
+    "full_name": "Nome Completo",
+    "full_name_placeholder": "Mario Rossi",
+    "email": "Email",
+    "email_placeholder": "mario@esempio.it",
+    "phone": "Telefono",
+    "phone_placeholder": "+251...",
+    "subject": "Oggetto",
+    "subject_options": {
+      "bulk": "Ordine Bulk / Export",
+      "local": "Distribuzione Locale",
+      "support": "Supporto Generale",
+      "careers": "Carriere"
+    },
+    "message": "Messaggio",
+    "message_placeholder": "Come possiamo aiutarti?",
+    "send_button": "Invia",
+    "sending": "Invio in corso...",
+    "success_message": "Grazie! Il tuo messaggio è stato inviato.",
+    "error_message": "Qualcosa è andato storto.",
+    "validation": {
+      "required": "Campo obbligatorio",
+      "invalid_email": "Email non valida",
+      "invalid_phone": "Telefono non valido"
+    }
+  },
+  "chat": {
+    "title": "Matinsun AI",
+    "online": "ONLINE",
+    "assistant": "Assistente AI",
+    "teaser_msg": "Chiedi a Matinsun AI...",
+    "placeholder": "Fammi una domanda...",
+    "welcome_msg": "Ciao! Benvenuto in Matinsun. Come posso aiutarti?",
+    "error_msg": "Spiacente, problemi di connessione."
+  }
+}
